@@ -1,0 +1,1002 @@
+[
+  {
+    "number": "02P1S1",
+    "french": "Tout le monde peut agir pour produire moins de déchets. Qu'en pensez-vous ?",
+    "chinese": "每个人都可以采取行动减少垃圾。您怎么看？"
+  },
+  {
+    "number": "02P1S2",
+    "french": "Il est possible de se remettre aux études ou de commencer des études à tout âge. Qu'en pensez-vous ?",
+    "chinese": "任何年龄都可以重新开始学习。您怎么看？"
+  },
+  {
+    "number": "02P1S3",
+    "french": "Les métiers liés à l'art (cinéma, musique, peinture, etc.) ne sont pas vus comme de vrais emplois. Qu'en pensez-vous ?",
+    "chinese": "与艺术相关的职业（电影、音乐、绘画等）不被视为真正的职业。您怎么看？"
+  },
+  {
+    "number": "02P1S4",
+    "french": "Les personnes âgées offrent souvent des conseils utiles. Qu'en pensez-vous ?",
+    "chinese": "老年人经常提供有用的建议。您怎么看？"
+  },
+  {
+    "number": "02P1S5",
+    "french": "Grâce aux réseaux sociaux, il est plus facile de se faire des connaissances et des amitiés. Qu'en pensez-vous ?",
+    "chinese": "由于社交网络，更容易结识新朋友。您怎么看？"
+  },
+  {
+    "number": "02P2S1",
+    "french": "Tous les étés, les magazines publient des recommandations pour perdre du poids. À votre avis, ces informations sont-elles efficaces et crédibles ? Pourquoi ?",
+    "chinese": "每年夏天，杂志都会发布减肥建议。在您看来，这些信息有效且可信吗？为什么？"
+  },
+  {
+    "number": "02P2S2",
+    "french": "Selon certains, des personnes très différentes ne peuvent pas garder une amitié durable. Êtes-vous d'accord ?",
+    "chinese": "根据一些人的说法，非常不同的人无法保持持久的友谊。您同意吗？"
+  },
+  {
+    "number": "02P2S3",
+    "french": "Voyager à l'étranger peut transformer une personne. Qu'en pensez-vous ?",
+    "chinese": "出国旅行可以改变一个人。您怎么看？"
+  },
+  {
+    "number": "02P2S4",
+    "french": "Les outils digitaux aident à économiser du temps dans la vie de tous les jours. Partage本Vous cet avis ?",
+    "chinese": "数字工具有助于在日常生活中节省时间。您同意这个观点吗？"
+  },
+  {
+    "number": "02P2S5",
+    "french": "Selon vous, est-ce simple de créer des amitiés lorsqu'on arrive dans un pays étranger ? Pourquoi ?",
+    "chinese": "根据您的看法，来到外国时建立友谊简单吗？为什么？"
+  },
+  {
+    "number": "02P3S1",
+    "french": "Pense本Vous qu'il soit simple de préserver sa culture d'origine en vivant à l'étranger ? Expliquez pourquoi.",
+    "chinese": "您认为在国外生活时保持原有文化简单吗？请解释为什么。"
+  },
+  {
+    "number": "02P3S2",
+    "french": "Faut-il toujours dire toute la vérité aux enfants ? Donnez votre avis.",
+    "chinese": "是否应该总是对孩子说实话？给出您的看法。"
+  },
+  {
+    "number": "02P3S3",
+    "french": "Pense本Vous que les établissements scolaires devraient valoriser davantage les activités liées à l'art (musique, théâtre, arts visuels, etc.) ? Pourquoi ?",
+    "chinese": "您认为学校应该更重视艺术活动（音乐、戏剧、视觉艺术等）吗？为什么？"
+  },
+  {
+    "number": "02P3S4",
+    "french": "Que pensez-vous des habitudes de consommation dans les pays riches ?",
+    "chinese": "您对富裕国家的消费习惯有什么看法？"
+  },
+  {
+    "number": "02P3S5",
+    "french": "À votre avis, les enfants peuvent-ils aider à mieux s'intégrer lorsqu'on arrive dans un pays étranger ? Expliquez pourquoi.",
+    "chinese": "在您看来，孩子能帮助更好地融入外国吗？请解释为什么。"
+  },
+  {
+    "number": "02P4S1",
+    "french": "De plus en plus de gens choisissent de devenir végétariens. Que pensez-vous de ce régime alimentaire ?",
+    "chinese": "越来越多的人选择成为素食者。您对这个饮食习惯有什么看法？"
+  },
+  {
+    "number": "02P4S2",
+    "french": "Peut-on vraiment tout acheter sur Internet ? Qu'en dites-vous ?",
+    "chinese": "真的可以在网上买到一切吗？您怎么说？"
+  },
+  {
+    "number": "02P4S3",
+    "french": "Le salaire est-il le facteur principal dans un emploi ? Êtes-vous d'accord ?",
+    "chinese": "工资是工作的主要因素吗？您同意吗？"
+  },
+  {
+    "number": "02P4S4",
+    "french": "Peut-on considérer les membres de la famille comme nos meilleurs amis ? Expliquez pourquoi.",
+    "chinese": "可以把家庭成员视为我们最好的朋友吗？请解释为什么。"
+  },
+  {
+    "number": "02P4S5",
+    "french": "La vie en ville est-elle plus facile pour les personnes âgées que la vie à la campagne ? Êtes-vous d'accord ?",
+    "chinese": "城市生活对老年人来说比农村生活更容易吗？您同意吗？"
+  },
+  {
+    "number": "02P5S1",
+    "french": "Pense本Vous qu'il soit plus facile pour les jeunes de vivre à l'étranger ? Pourquoi ?",
+    "chinese": "您认为年轻人更容易在国外生活吗？为什么？"
+  },
+  {
+    "number": "02P5S2",
+    "french": "Pense本Vous que le travail à distance aide vraiment à mieux équilibrer la vie professionnelle et la vie privée ?",
+    "chinese": "您认为远程工作真的有助于更好地平衡职业和个人生活吗？"
+  },
+  {
+    "number": "02P5S3",
+    "french": "La présence de caméras dans les lieux publics permet-elle réellement d'améliorer la sécurité ? Qu'en pensez-vous ?",
+    "chinese": "公共场所摄像头的存在真的能改善安全吗？您怎么看？"
+  },
+  {
+    "number": "02P5S4",
+    "french": "L'habillement a-t-il une influence dans la vie de chaque jour ? Pourquoi ?",
+    "chinese": "穿着对日常生活有影响吗？为什么？"
+  },
+  {
+    "number": "02P5S5",
+    "french": "Pense本Vous que les actions simples de chaque jour puissent réellement avoir un impact sur la protection de la planète ? Pourquoi ?",
+    "chinese": "您认为每天的简单行动真的可以对保护地球产生影响吗？为什么？"
+  },
+  {
+    "number": "02P6S1",
+    "french": "Pense本Vous que l'autorité soit indispensable pour bien éduquer les enfants ? Justifiez votre point de vue.",
+    "chinese": "您认为权威对于好好教育孩子是必不可少的吗？请说明您的观点。"
+  },
+  {
+    "number": "02P6S2",
+    "french": "Quels impacts et quels risques peuvent avoir l'usage régulier des téléphones, des ordinateurs et des tablettes ?",
+    "chinese": "regular使用手机、电脑和平板电脑可能产生什么影响和风险？"
+  },
+  {
+    "number": "02P6S3",
+    "french": "Pour favoriser l'égalité, certains pays imposent la parité hommes-femmes dans le domaine politique. Qu'en pensez-vous ?",
+    "chinese": "为了促进平等，一些国家在政治领域强制男女比例。您怎么看？"
+  },
+  {
+    "number": "02P6S4",
+    "french": "Est-il nécessaire de vivre dans un pays pour vraiment comprendre sa culture ?",
+    "chinese": "必须生活在一个国家才能真正理解其文化吗？"
+  },
+  {
+    "number": "02P6S5",
+    "french": "Est-il facile de travailler dans un autre pays ? Expliquez pourquoi.",
+    "chinese": "在其他国家工作容易吗？请解释为什么。"
+  },
+  {
+    "number": "02P7S1",
+    "french": "De nos jours, est-il faisable de vivre sans télévision ? Expliquez.",
+    "chinese": "今天没有电视生活可行吗？请解释。"
+  },
+  {
+    "number": "02P7S2",
+    "french": "Actuellement, beaucoup de gens cherchent à améliorer leur apparence. Qu'en pensez-vous ?",
+    "chinese": "现在很多人试图改善外表。您怎么看？"
+  },
+  {
+    "number": "02P7S3",
+    "french": "Est-ce que le stress peut devenir un facteur de motivation ? Pourquoi ?",
+    "chinese": "压力可以成为动力因素吗？为什么？"
+  },
+  {
+    "number": "02P7S4",
+    "french": "Les métiers les plus difficiles devraient-ils être mieux payés ? Qu'en pensez-vous ?",
+    "chinese": "最难的职业应该得到更高的报酬吗？您怎么看？"
+  },
+  {
+    "number": "02P7S5",
+    "french": "D'après vous, quelles mesures un pays peut-il adopter pour faciliter l'intégration des étrangers ?",
+    "chinese": "根据您看来，一个国家可以采取什么措施促进外国人融入？"
+  },
+  {
+    "number": "02P8S1",
+    "french": "Vaut-il mieux immigrer seul(e) ou avec sa famille ? Qu'en pensez-vous ?",
+    "chinese": "独自移民还是与家人一起更好？您怎么看？"
+  },
+  {
+    "number": "02P8S2",
+    "french": "Pense本Vous que nos habitudes alimentaires se transforment au fil des années ?",
+    "chinese": "您认为我们的饮食习惯会随着时间改变吗？"
+  },
+  {
+    "number": "02P8S3",
+    "french": "Pense本Vous qu'il faille maîtriser son métier pour progresser dans la hiérarchie d'une entreprise ?",
+    "chinese": "您认为必须精通自己的职业才能在公司晋升吗？"
+  },
+  {
+    "number": "02P8S4",
+    "french": "La diversité dans les écoles aide-t-elle tous les élèves à mieux s'épanouir ?",
+    "chinese": "学校的多元化是否帮助所有学生更好地成长？"
+  },
+  {
+    "number": "02P8S5",
+    "french": "Les employeurs devraient-ils offrir des formations à leurs employés tout au long de leur carrière ? Est-ce bénéfique pour tous ?",
+    "chinese": "雇主是否应该为员工在整个职业生涯中提供培训？这对所有人有益吗？"
+  },
+  {
+    "number": "02P9S1",
+    "french": "Est-il possible de se fier aux rendez-vous médicaux à distance ? Pourquoi ?",
+    "chinese": "可以相信远程医疗预约吗？为什么？"
+  },
+  {
+    "number": "02P9S2",
+    "french": "Doit-on apprendre les technologies à l'école dès le plus jeune âge ? Pourquoi ?",
+    "chinese": "应该从小在学校学习技术吗？为什么？"
+  },
+  {
+    "number": "02P9S3",
+    "french": "Existe-t-il des professions plus utiles que d'autres ? Pourquoi ?",
+    "chinese": "是否存在比其他职业更有用的职业？为什么？"
+  },
+  {
+    "number": "02P9S4",
+    "french": "La consommation d'objets comme les vêtements et les téléphones est-elle excessive ? Pourquoi ?",
+    "chinese": "衣服和手机等物品的消费是否过度？为什么？"
+  },
+  {
+    "number": "02P9S5",
+    "french": "Les entreprises devraient-elles réduire le télétravail pour leurs salariés ? Pourquoi ?",
+    "chinese": "公司是否应该减少员工的远程工作？为什么？"
+  },
+  {
+    "number": "02P10S1",
+    "french": "S'installer à l'étranger pour travailler ne présente pas de difficultés. Êtes-vous d'accord ? Expliquez pourquoi.",
+    "chinese": "在国外定居工作没有困难。您同意吗？请解释为什么。"
+  },
+  {
+    "number": "02P10S2",
+    "french": "Le stress peut avoir des effets positifs et encourager les personnes à agir. Qu'en pensez-vous ?",
+    "chinese": "压力可以有积极的效果并鼓励人们行动。您怎么看？"
+  },
+  {
+    "number": "02P10S3",
+    "french": "Est-il important d'adopter une attitude autoritaire envers ses enfants ? Qu'en pensez-vous ?",
+    "chinese": "对孩子采取权威态度重要吗？您怎么看？"
+  },
+  {
+    "number": "02P10S4",
+    "french": "Que pensez-vous de la qualité de la nourriture dans votre pays ? Pourquoi ?",
+    "chinese": "您对您国家食品质量有什么看法？为什么？"
+  },
+  {
+    "number": "02P10S5",
+    "french": "La télévision contribue à l'éducation des enfants. Qu'en pensez-vous ?",
+    "chinese": "电视有助于儿童教育。您怎么看？"
+  },
+  {
+    "number": "02P11S1,03P5S1",
+    "french": "Certaines personnes préfèrent vivre sans se servir de la technologie (téléphone, Internet, ordinateur). Qu'en pensez-vous ?",
+    "chinese": "有些人更喜欢不使用技术（手机、电脑、网络）生活。您怎么看？"
+  },
+  {
+    "number": "02P11S2,03P5S2",
+    "french": "De nombreuses personnes se tournent vers la chirurgie esthétique pour sembler plus jeunes. Qu'en pensez-vous ?",
+    "chinese": "许多人转向整形手术让自己看起来更年轻。您怎么看？"
+  },
+  {
+    "number": "02P11S3,03P5S3",
+    "french": "Obtenir un emploi quand on est jeune peut poser plus de difficultés. Êtes-vous d'accord ? Pourquoi ?",
+    "chinese": "年轻时找工作可能更困难。您同意吗？为什么？"
+  },
+  {
+    "number": "02P11S4,03P5S4",
+    "french": "Faut-il forcer les enfants à faire du sport ? Qu'en pensez-vous ? Pourquoi ?",
+    "chinese": "应该强迫孩子运动吗？您怎么看？为什么？"
+  },
+  {
+    "number": "02P11S5,03P5S5",
+    "french": "La croissance du tourisme peut détériorer certaines régions. Qu'en pensez-vous ?",
+    "chinese": "旅游增长可能会损害某些地区。您怎么看？"
+  },
+  {
+    "number": "02P12S1",
+    "french": "Est-il approprié d'offrir un téléphone portable à un enfant ? Pourquoi ?",
+    "chinese": "给孩子手机合适吗？为什么？"
+  },
+  {
+    "number": "02P12S2",
+    "french": "Faut-il que les transports en commun soient accessibles gratuitement à tout le monde ? Qu'en pensez-vous ?",
+    "chinese": "公共交通应该对所有人免费开放吗？您怎么看？"
+  },
+  {
+    "number": "02P12S3",
+    "french": "Faut-il réduire le temps de travail pour vivre plus pleinement ? Qu'en pensez-vous ?",
+    "chinese": "应该减少工作时间以更充实地生活吗？您怎么看？"
+  },
+  {
+    "number": "02P12S4",
+    "french": "Est-il plus plaisant de vivre à la campagne qu'en ville ? Êtes-vous d'accord ?",
+    "chinese": "在农村生活比在城市更愉快吗？您同意吗？"
+  },
+  {
+    "number": "02P12S5",
+    "french": "Est-ce que voyager est uniquement réservé pour les personnes riches ? Êtes-vous d'accord ?",
+    "chinese": "旅行只是富人的专利吗？您同意吗？"
+  },
+  {
+    "number": "02P13S1",
+    "french": "Quel est votre avis sur les actions prises dans votre pays pour diminuer la pollution ?",
+    "chinese": "您对您国家为减少污染采取的行动有什么看法？"
+  },
+  {
+    "number": "02P13S2",
+    "french": "À votre avis, vivre de longues années à l'étranger fait-il oublier sa culture d'origine ? Expliquez.",
+    "chinese": "在您看来，长期在国外生活会忘记原生文化吗？请解释。"
+  },
+  {
+    "number": "02P13S3",
+    "french": "À votre avis, les jeux vidéo peuvent-ils nuire aux enfants ? Pourquoi ?",
+    "chinese": "在您看来，电子游戏会伤害孩子吗？为什么？"
+  },
+  {
+    "number": "02P13S4",
+    "french": "Connaître le pays d'accueil est-il essentiel pour un immigrant ? Expliquez pourquoi.",
+    "chinese": "了解移居国对移民来说必不可少吗？请解释为什么。"
+  },
+  {
+    "number": "02P13S5",
+    "french": "Que recherchent les gens lorsqu'ils choisissent de vivre dans un autre pays ?",
+    "chinese": "人们选择生活在另一个国家时寻求什么？"
+  },
+  {
+    "number": "02P14S1",
+    "french": "De nos jours, est-il possible de changer de métier à tout âge ? Qu'en pensez-vous ?",
+    "chinese": "今天，任何年龄都可能换职业吗？您怎么看？"
+  },
+  {
+    "number": "02P14S2",
+    "french": "Est-il possible de vivre dans un pays sans connaître sa langue ? Quel est votre point de vue ?",
+    "chinese": "不了解一个国家的语言可能在那里生活吗？您的观点是什么？"
+  },
+  {
+    "number": "02P14S3",
+    "french": "Pense本Vous que la croissance du tourisme est en contradiction avec la protection de la nature ?",
+    "chinese": "您认为旅游增长与自然保护相矛盾吗？"
+  },
+  {
+    "number": "02P14S4",
+    "french": "Faut-il que les parents surveillent les amis de leurs enfants ? Quel est votre point de vue ?",
+    "chinese": "父母应该监督孩子的朋友吗？您的观点是什么？"
+  },
+  {
+    "number": "02P14S5",
+    "french": "Offrir la gratuité des transports en commun dans les villes est-elle une solution intéressante ? Pourquoi ?",
+    "chinese": "在城市提供公共交通免费是一个有趣的解决方案吗？为什么？"
+  },
+  {
+    "number": "03P1S1",
+    "french": "Faut-il développer encore plus le secteur du tourisme dans votre pays ? Pourquoi ?",
+    "chinese": "是否应该进一步发展您国家的旅游业？为什么？"
+  },
+  {
+    "number": "03P1S2",
+    "french": "S'installer à l'étranger nécessite beaucoup de courage. Partagez-vous cet avis ?",
+    "chinese": "定居国外需要很大的勇气。您同意这个观点吗？"
+  },
+  {
+    "number": "03P1S3",
+    "french": "À votre avis, quelles raisons peuvent-amener quelqu'un à exercer un emploi à l'étranger ?",
+    "chinese": "在您看来，什么原因可以使人到国外工作？"
+  },
+  {
+    "number": "03P1S4",
+    "french": "Faut-il absolument vivre dans un pays pour bien comprendre sa culture ? Justifiez.",
+    "chinese": "必须生活在一个国家才能很好地理解其文化吗？请说明理由。"
+  },
+  {
+    "number": "03P1S5",
+    "french": "Est-il suffisant de maîtriser la langue du pays d'accueil pour réussir son intégration ? Pourquoi ?",
+    "chinese": "掌握居住国的语言足以成功融入吗？为什么？"
+  },
+  {
+    "number": "03P2S1",
+    "french": "La gentillesse garantit-elle à chaque fois l'écoute et le respect des autres ? Qu'en pensez-vous ?",
+    "chinese": "善良每次都能保证倾听和尊重他人吗？您怎么看？"
+  },
+  {
+    "number": "03P2S2",
+    "french": "Est-il possible de se sentir heureux en restant célibataire ? Qu'en pensez-vous ?",
+    "chinese": "保持单身可能感到幸福吗？您怎么看？"
+  },
+  {
+    "number": "03P2S3",
+    "french": "Pense本Vous qu'il soit nécessaire de réserver une journée pour les droits des femmes ? Pourquoi ?",
+    "chinese": "您认为有必要为妇女权利设立一个专门的日子吗？为什么？"
+  },
+  {
+    "number": "03P2S4",
+    "french": "La télévision est-elle un bon outil pour acquérir des connaissances ? Qu'en pensez-vous ?",
+    "chinese": "电视是获取知识的好工具吗？您怎么看？"
+  },
+  {
+    "number": "03P2S5",
+    "french": "Pense本Vous qu'il soit nécessaire d'apprécier son métier pour réussir professionnellement ? Expliquez.",
+    "chinese": "您认为欣赏自己的工作对职业成功有必要吗？请解释。"
+  },
+  {
+    "number": "03P3S1",
+    "french": "À votre avis, est-il préférable que tous les employés d'une entreprise gagnent le même salaire ? Pourquoi ?",
+    "chinese": "在您看来，公司所有员工领相同的工资更好吗？为什么？"
+  },
+  {
+    "number": "03P3S2",
+    "french": "Pense本Vous que le gouvernement devrait interdire la vente de cigarettes et d'alcool ? Pourquoi ?",
+    "chinese": "您认为政府应该禁止香烟和酒精销售吗？为什么？"
+  },
+  {
+    "number": "03P3S3",
+    "french": "Selon vous, est-il possible d'être heureux sans avoir d'amis ? Pourquoi ?",
+    "chinese": "根据您的看法，没有朋友可能幸福吗？为什么？"
+  },
+  {
+    "number": "03P3S4",
+    "french": "Pense本Vous que l'exploration de l'espace est trop chère et qu'elle n'est pas nécessaire ? Pourquoi ?",
+    "chinese": "您认为太空探索太贵且不必要吗？为什么？"
+  },
+  {
+    "number": "03P3S5",
+    "french": "Pense本Vous qu'il serait préférable d'interdire l'utilisation des téléphones portables aux enfants ? Pourquoi ?",
+    "chinese": "您认为最好禁止儿童使用手机吗？为什么？"
+  },
+  {
+    "number": "03P4S1,04P4S1",
+    "french": "Certaines préfèrent ne plus regarder les actualités télévisées. Qu'en pensent-ils ?",
+    "chinese": "有些人更喜欢不再看新闻节目。您怎么看？"
+  },
+  {
+    "number": "03P4S2,04P4S2",
+    "french": "De jeunes Canadiens choisissent d'habiter chez leurs parents, parce qu'ils s'y sentent confortables. Qu'en pensez-vous ?",
+    "chinese": "加拿大年轻人选择住在父母家里，因为他们感到舒适。您怎么看？"
+  },
+  {
+    "number": "03P4S3,04P4S3",
+    "french": "L'utilisation d'Internet peut-amener les personnes à se sentir seules ? Qu'en pensez-vous ?",
+    "chinese": "使用互联网会导致人们感到孤独吗？您怎么看？"
+  },
+  {
+    "number": "03P4S4,04P4S4",
+    "french": "Selon vous, parmi les principaux enjeux actuels (humanitaire, social ou culturel), laquelle mérite d'être priorisée dans le monde actuel ? Justifiez.",
+    "chinese": "根据您的看法，在当前的主要问题（人道主义、社会或文化）中，哪个值得在当今世界优先考虑？请说明理由。"
+  },
+  {
+    "number": "03P4S5,04P4S5",
+    "french": "Quelles sont les trois principales choses à réfléchir avant de se lancer dans un projet d'immigration au Québec ? Expliquez.",
+    "chinese": "在启动魁北克移民项目之前需要考虑的三个主要事项是什么？请解释。"
+  },
+  {
+    "number": "03P6S1",
+    "french": "Selon vous, les livres ont-ils perdu leur utilité dans la société actuelle ?",
+    "chinese": "根据您的看法，书籍在当今社会失去用处了吗？"
+  },
+  {
+    "number": "03P6S2",
+    "french": "Est-il possible de se passer de médicaments aujourd'hui ? Pourquoi ?",
+    "chinese": "今天可能不用药吗？为什么？"
+  },
+  {
+    "number": "03P6S3",
+    "french": "Est-ce plus facile de s'adapter à un nouveau pays quand on est jeune ? Quel est votre avis ?",
+    "chinese": "年轻时不更容易适应新国家吗？您的看法是什么？"
+  },
+  {
+    "number": "03P6S4",
+    "french": "Selon vous, les prestations sociales réduisent-elles la solidarité entre les membres d'une famille ? Expliquez.",
+    "chinese": "根据您的看法，社会福利是否减少了家庭成员之间的团结？请解释。"
+  },
+  {
+    "number": "03P6S5",
+    "french": "Selon vous, est-il nécessaire de suivre de longues études pour réussir dans la vie ?",
+    "chinese": "根据您的看法，人生成功需要长期学习吗？"
+  },
+  {
+    "number": "03P7S1",
+    "french": "De nos jours, certaines personnes决定 live without téléphone portable. Quel est votre avis ?",
+    "chinese": "今天有些人决定没有手机生活。您的看法是什么？"
+  },
+  {
+    "number": "03P7S2",
+    "french": "Selon vous, doit-on donner une éducation différente aux filles et aux garçons ? Pour quelles raisons ?",
+    "chinese": "根据您的看法，应该给女孩和男孩不同的教育吗？出于什么原因？"
+  },
+  {
+    "number": "03P7S3",
+    "french": "Pense本Vous qu'on devrait interdire les jeux d'argent et de hasard ? Pourquoi ?",
+    "chinese": "您认为应该禁止赌博游戏吗？为什么？"
+  },
+  {
+    "number": "03P7S4",
+    "french": "Pour quelles raisons quelqu'un déciderait-il de s'installer à l'étranger ?",
+    "chinese": "出于什么原因有人会决定定居国外？"
+  },
+  {
+    "number": "03P7S5",
+    "french": "Pense本Vous qu'un animal de compagnie peut être positif pour une personne âgée ? Pourquoi ?",
+    "chinese": "您认为宠物对老年人可能有积极意义吗？为什么？"
+  },
+  {
+    "number": "03P8S1",
+    "french": "Faut-il inclure l'enseignment des technologies modernes (Internet, réseaux sociaux, etc.) dans le programme scolaire ? Pourquoi ?",
+    "chinese": "是否应该在学校课程中加入现代技术教学（互联网、社交网络等）？为什么？"
+  },
+  {
+    "number": "03P8S2",
+    "french": "Certaines personnes estiment qu'il est impossible de combattre le stress. Quel est votre avis ?",
+    "chinese": "有些人认为不可能对抗压力。您的看法是什么？"
+  },
+  {
+    "number": "03P8S3",
+    "french": "Quelles peuvent être les motivations d'une personne pour étudier à l'étranger ?",
+    "chinese": "一个人去国外学习的动机可能是什么？"
+  },
+  {
+    "number": "03P8S4",
+    "french": "Quel est votre avis sur le fait de posséder un animal domestique chez soi ?",
+    "chinese": "您对在家里养宠物的看法是什么？"
+  },
+  {
+    "number": "03P8S5",
+    "french": "D'après vous, comment les jeux vidéo influencent-ils les enfants ? Pourquoi ?",
+    "chinese": "根据您看来，视频游戏如何影响儿童？为什么？"
+  },
+  {
+    "number": "03P9S1",
+    "french": "De nos jours, grâce à Internet, les relations à distance peuvent-elles être aussi solides que les relations directes ? Partage本Vous cet avis ?",
+    "chinese": "今天，由于互联网，远程关系能和直接关系一样牢固吗？您同意这个观点吗？"
+  },
+  {
+    "number": "03P9S2",
+    "french": "Selon vous, est-ce que les jeunes ont plus de facilité à apprendre une langue étrangère que les personnes âgées ?",
+    "chinese": "根据您的看法，年轻人是否比老年人更容易学外语？"
+  },
+  {
+    "number": "03P9S3",
+    "french": "Pourquoi, selon vous, certaines personnes ne montrent-elles pas d'intérêt pour la politique ?",
+    "chinese": "为什么根据您的看法有些人对政治不感兴趣？"
+  },
+  {
+    "number": "03P9S4",
+    "french": "Pense本Vous que vivre en ville provoque toujours du stress ? Êtes-vous d'accord ?",
+    "chinese": "您认为在城市生活总是导致压力吗？您同意吗？"
+  },
+  {
+    "number": "03P9S5",
+    "french": "Pense本Vous qu'il est nécessaire d'avoir une expérience à l'étranger durant sa carrière professionnelle ? Pourquoi ?",
+    "chinese": "您认为职业生涯中需要国外经验吗？为什么？"
+  },
+  {
+    "number": "04P1S1",
+    "french": "Selon vous, doit-on protéger tous les animaux en voie de disparition ? Pourquoi ?",
+    "chinese": "根据您的看法，是否应该保护所有濒危动物？为什么？"
+  },
+  {
+    "number": "04P1S2",
+    "french": "L'essentiel dans la vie est-il de trouver du bonheur au travail ? Qu'en pensez-vous ?",
+    "chinese": "人生最重要的是在工作中找到幸福吗？您怎么看？"
+  },
+  {
+    "number": "04P1S3",
+    "french": "Selon vous, lire est-il une activité inutile ? Pourquoi ?",
+    "chinese": "根据您的看法，阅读是无用的活动吗？为什么？"
+  },
+  {
+    "number": "04P1S4",
+    "french": "Pensez-vous que l'on puisse être épanoui en vivant seul ? Pourquoi ?",
+    "chinese": "您认为一个人生活可以感到充实吗？为什么？"
+  },
+  {
+    "number": "04P1S5",
+    "french": "Le plus important pour conserver la santé est-il de bien se nourrir ? Qu'en pensez-vous ?",
+    "chinese": "保持健康最重要的是吃得好吗？您怎么看？"
+  },
+  {
+    "number": "04P2S1",
+    "french": "Les universités devraient-elles bénéficier de plus de financements ? Pourquoi ?",
+    "chinese": "大学应该获得更多资金吗？为什么？"
+  },
+  {
+    "number": "04P2S2",
+    "french": "Quelles expériences ou sites recommanderiez-vous à un étranger qui visite votre pays pour la première fois ? Pourquoi ?",
+    "chinese": "您会推荐什么体验或景点给第一次访问您国家的外国人？为什么？"
+  },
+  {
+    "number": "04P2S3",
+    "french": "Est-ce que les bénéfices de vivre à l'étranger surpassent ses inconvénients ? Pourquoi ?",
+    "chinese": "在国外生活的好处是否超过其缺点？为什么？"
+  },
+  {
+    "number": "04P2S4",
+    "french": "Quelles mesures pourrait-on prendre pour inciter les personnes à faire davantage de sport ?",
+    "chinese": "可以采取什么措施鼓励人们多运动？"
+  },
+  {
+    "number": "04P2S5",
+    "french": "Les employés sont-ils surtout motivés par leur salaire ? Pourquoi ?",
+    "chinese": "员工主要被工资所激励吗？为什么？"
+  },
+  {
+    "number": "04P3S1",
+    "french": "Aujourd'hui, les personnes n'échangeant presque plus de lettres ou de cartes (de vœux, d'amour, etc.). Pensez-vous que c'est dommage ?",
+    "chinese": "今天人们几乎不再交换信件或卡片（贺卡、情书等）。您觉得遗憾吗？"
+  },
+  {
+    "number": "04P3S2",
+    "french": "Pensez-vous qu'il soit possible de vivre sans voiture dans la vie actuelle ?",
+    "chinese": "您认为在当今生活中没有汽车可能吗？"
+  },
+  {
+    "number": "04P3S3",
+    "french": "Pensez-vous qu'il soit plus simple de vivre seul(e) que de vivre en famille ?",
+    "chinese": "您认为独自生活比家庭生活更简单吗？"
+  },
+  {
+    "number": "04P3S4",
+    "french": "Est-il raisonnable de faire travailler les personnes jusqu'à l'âge de 70 ans ? Pourquoi ?",
+    "chinese": "让人工作到70岁合理吗？为什么？"
+  },
+  {
+    "number": "04P3S5",
+    "french": "Vivre une expérience à l'étranger apporte toujours des avantages. Qu'en pensez-vous ?",
+    "chinese": "在国外生活总能带来好处。您怎么看？"
+  },
+  {
+    "number": "04P5S1",
+    "french": "Pensez-vous qu'on puisse vivre aujourd'hui sans Internet ? Pourquoi ?",
+    "chinese": "您认为今天没有互联网可以生活吗？为什么？"
+  },
+  {
+    "number": "04P5S2",
+    "french": "À votre avis, faut-il de l'autorité pour élever correctement un enfant ? Pourquoi ?",
+    "chinese": "在您看来，教育孩子需要权威吗？为什么？"
+  },
+  {
+    "number": "04P5S3",
+    "french": "Pensez-vous que les transports en commun doivent être accessibles gratuitement à tous les habitants des grandes villes ?",
+    "chinese": "您认为公共交通应该对大城市所有居民免费开放吗？"
+  },
+  {
+    "number": "04P5S4",
+    "french": "La bonne santé exige-t-elle de consommer seulement des produits biologiques ? Êtes-vous d'accord ?",
+    "chinese": "健康是否要求只消费有机产品？您同意吗？"
+  },
+  {
+    "number": "04P5S5",
+    "french": "Faut-il avoir un niveau d'études élevé pour réussir dans la vie ? Pourquoi ?",
+    "chinese": "人生成功需要高学历吗？为什么？"
+  },
+  {
+    "number": "04P6S1",
+    "french": "De nos jours, il est possible de vivre sans voiture. Qu'en pensez-vous ?",
+    "chinese": "今天可以没有汽车生活。您怎么看？"
+  },
+  {
+    "number": "04P6S2",
+    "french": "Le développement du télétravail en est une amélioration pour tous. Qu'en pensez-vous ?",
+    "chinese": "远程工作的发展对所有人都是改进。您怎么看？"
+  },
+  {
+    "number": "04P6S3",
+    "french": "Peut-on vivre aujourd'hui sans téléphone portable ? Quel est votre avis ?",
+    "chinese": "今天可以没有手机生活吗？您的看法是什么？"
+  },
+  {
+    "number": "04P6S4",
+    "french": "Pensez-vous que les personnes célèbres devraient jouer un rôle plus actif dans la vie publique ?",
+    "chinese": "您认为名人应该在公共生活中扮演更积极的角色吗？"
+  },
+  {
+    "number": "04P6S5",
+    "french": "Vivre à l'étranger implique-t-il de rester proche de la communauté de son pays natal ? Quel est votre avis ?",
+    "chinese": "在国外生活是否意味着要与祖国社区保持联系？您的看法是什么？"
+  },
+  {
+    "number": "04P7S1",
+    "french": "S'installer à l'étranger, est-ce changer de culture ? Qu'en pensez-vous ?",
+    "chinese": "定居国外是改变文化吗？您怎么看？"
+  },
+  {
+    "number": "04P7S2",
+    "french": "Aujourd'hui, les jeunes sont de moins en moins respectueux. Êtes-vous d'accord ? Pourquoi ?",
+    "chinese": "今天年轻人越来越不尊重他人。您同意吗？为什么？"
+  },
+  {
+    "number": "04P7S3",
+    "french": "Il n'est pas facile de vivre en solitaire. Êtes-vous d'accord ?",
+    "chinese": "独自生活不容易。您同意吗？"
+  },
+  {
+    "number": "04P7S4",
+    "french": "Pensez-vous qu'il est facile de se faire des amis dans un pays étranger ? Pourquoi ?",
+    "chinese": "您认为在外国容易交到朋友吗？为什么？"
+  },
+  {
+    "number": "04P7S5",
+    "french": "Peut-on se passer d'Internet dans la vie quotidienne ? Pourquoi ?",
+    "chinese": "日常生活可以没有互联网吗？为什么？"
+  },
+  {
+    "number": "04P8S1",
+    "french": "De nombreuses personnes n'apprécient pas de voyager seuls. Partagez-vous cette opinion ? Pourquoi ?",
+    "chinese": "许多人不喜欢独自旅行。您同意这个观点吗？为什么？"
+  },
+  {
+    "number": "04P8S2",
+    "french": "Pourquoi les gens s'intéressent-ils aux voyages en train, en avion ou en bus (selon le contexte local) ?",
+    "chinese": "为什么人们对火车、飞机或巴士旅行感兴趣（根据当地情况）？"
+  },
+  {
+    "number": "04P8S3",
+    "french": "Est-il important d'apprendre à utiliser les nouvelles technologies (Internet, réseaux sociaux, etc.) dès l'enfance ? Pourquoi ?",
+    "chinese": "从童年学习使用新技术（互联网、社交网络等）重要吗？为什么？"
+  },
+  {
+    "number": "04P8S4",
+    "french": "Quelles sont les raisons qui peuvent pousser une personne à s'engager dans une action humanitarian ?",
+    "chinese": "什么理由可以促使一个人参与人道主义行动？"
+  },
+  {
+    "number": "04P8S5",
+    "french": "Faut-il maîtriser la langue du pays où l'on réside ? Pourquoi ?",
+    "chinese": "必须掌握居住国的语言吗？为什么？"
+  },
+  {
+    "number": "04P9S1",
+    "french": "Pense本Vous que le téléphone portable personnel devrait être interdit au travail ?",
+    "chinese": "您认为个人手机应该在工作时被禁止吗？"
+  },
+  {
+    "number": "04P9S2",
+    "french": "Les ONG et les associations sont-elles les seules capables d'aider les personnes pauvres ? Qu'en pensez-vous ?",
+    "chinese": "非政府组织和协会是帮助穷人的唯一途径吗？您怎么看？"
+  },
+  {
+    "number": "04P9S3",
+    "french": "Pense本Vous que les disciplines culturelles (musique, dessin, théâtre, etc.) ne devraient pas faire partie de l'enseignment scolaire ? Pourquoi ?",
+    "chinese": "您认为文化学科（音乐、绘画、戏剧等）不应该成为学校教学的一部分吗？为什么？"
+  },
+  {
+    "number": "04P9S4",
+    "french": "Est-ce que maîtriser la langue du pays d'accueil est suffisant pour réussir son intégration ? Pourquoi ?",
+    "chinese": "掌握居住国的语言足以成功融入吗？为什么？"
+  },
+  {
+    "number": "04P9S5",
+    "french": "Selon vous, la télévision est-elle indispensable à l'éducation des enfants ? Pourquoi ?",
+    "chinese": "根据您的看法，电视对儿童教育必不可少吗？为什么？"
+  },
+  {
+    "number": "04P10S1",
+    "french": "Selon vous, réussir sa carrière dépend-il surtout des études et du diplôme ?",
+    "chinese": "根据您看来，职业成功主要取决于学习和文凭吗？"
+  },
+  {
+    "number": "04P10S2",
+    "french": "Selon vous, est-ce positif que les personnes âgées restent actives dans le monde du travail ?",
+    "chinese": "根据您的看法，老年人保持在工作世界中积极是积极的吗？"
+  },
+  {
+    "number": "04P10S3",
+    "french": "De nombreuses personnes consacrent leur temps libre à des activités bénévoles. Qu'en pensez-vous ?",
+    "chinese": "许多人将空闲时间用于志愿活动。您怎么看？"
+  },
+  {
+    "number": "04P10S4",
+    "french": "Préférez-vous regarder des films ou aller au théâtre ? Pourquoi ?",
+    "chinese": "您更喜欢看电影还是看戏？为什么？"
+  },
+  {
+    "number": "04P10S5",
+    "french": "Selon vous, à quel âge est-il préférable d'émigrer ? Pourquoi ?",
+    "chinese": "根据您的看法，移民最好在什么年龄？为什么？"
+  },
+  {
+    "number": "05P1S1",
+    "french": "Que pensez-vous des mesures mises en place dans votre pays pour réduire la pollution ?",
+    "chinese": "你如何看待你们国家为减少污染而采取的措施？"
+  },
+  {
+    "number": "05P1S2",
+    "french": "Selon vous, oublie-t-on sa culture d'origine lorsqu'on vit longtemps à l'étranger ? Expliquez votre avis.",
+    "chinese": "你认为长期在国外生活会忘记自己的文化根源吗？解释你的观点。"
+  },
+  {
+    "number": "05P1S3",
+    "french": "Pensez-vous que les jeux vidéo ont des effets négatifs sur les enfants ? Pourquoi ?",
+    "chinese": "你认为电子游戏对儿童有负面影响吗？为什么？"
+  },
+  {
+    "number": "05P1S4",
+    "french": "Quand on immigre, est-il important, selon vous, de bien connaître le pays d'accueil ? Pourquoi ?",
+    "chinese": "当移民时，根据你的看法，是否需要很好地了解移居国？为什么？"
+  },
+  {
+    "number": "05P1S5",
+    "french": "À votre avis, qu'est-ce que les personnes cherchent lorsqu'elles s'installent à l'étranger ?",
+    "chinese": "在你看来，人们在决定移居国外时寻求的是什么？"
+  },
+  {
+    "number": "05P2S1",
+    "french": "Est-il simple de conserver sa culture d'origine lorsqu'on vit à l'étranger ? Pourquoi ?",
+    "chinese": "在国外保持自己的文化传统容易吗？为什么？"
+  },
+  {
+    "number": "05P2S2",
+    "french": "Doit-on toujours être totalement honnête avec les enfants ? Qu'en pensez-vous ?",
+    "chinese": "对孩子是否应该完全诚实？你怎么看？"
+  },
+  {
+    "number": "05P2S3",
+    "french": "Les écoles devraient-elles accorder davantage d'importance aux activités artistiques (musique, théâtre, arts plastiques, etc.) ? Qu'en pensez-vous ?",
+    "chinese": "学校是否应该更重视艺术活动（音乐、戏剧、视觉艺术等）？你怎么看？"
+  },
+  {
+    "number": "05P2S4",
+    "french": "Quel est votre avis sur les modes de consommation dans les pays développés ?",
+    "chinese": "你对发达国家的消费模式有什么看法？"
+  },
+  {
+    "number": "05P2S5",
+    "french": "Pensez-vous que la présence d'enfants facilite l'intégration dans un nouveau pays ? Pourquoi ?",
+    "chinese": "你认为有孩子能帮助在新国家更容易融入吗？为什么？"
+  },
+  {
+    "number": "05P3S1",
+    "french": "Selon vous, l'autorité est-elle indispensable dans l'éducation des enfants ? Expliquez votre avis.",
+    "chinese": "你认为权威在儿童教育中不可或缺吗？解释你的观点。"
+  },
+  {
+    "number": "05P3S2",
+    "french": "Quels effets et quels risques voyez-vous dans l'usage quotidien des appareils électroniques comme les téléphones, ordinateurs ou tablettes ?",
+    "chinese": "你如何看待日常使用手机、电脑或平板电脑的影响和风险？"
+  },
+  {
+    "number": "05P3S3",
+    "french": "Certains pays imposent une parité entre hommes et femmes en politique pour favoriser l'égalité. Que pensez-vous de cette décision ?",
+    "chinese": "一些国家实行政治性别配额以促进平等。你对这个决定有什么看法？"
+  },
+  {
+    "number": "05P3S4",
+    "french": "Faut-il, selon vous, vivre dans un pays pour en comprendre réellement la culture ?",
+    "chinese": "你认为必须生活在个国家才能真正理解其文化吗？"
+  },
+  {
+    "number": "05P3S5",
+    "french": "Pense本Vous qu'il soit simple de travailler à l'étranger ? Pourquoi ?",
+    "chinese": "你认为在国外工作容易吗？为什么？"
+  },
+  {
+    "number": "05P4S1",
+    "french": "Pour profiter de la vie, il faut gagner beaucoup d'argent. Êtes-vous d'accord ? Pourquoi ?",
+    "chinese": "要享受生活必须赚很多钱。你同意吗？为什么？"
+  },
+  {
+    "number": "05P4S2",
+    "french": "Selon vous, Internet a-t-il modifié les comportements au travail ?",
+    "chinese": "你认为互联网改变了工作行为吗？"
+  },
+  {
+    "number": "05P4S3",
+    "french": "Parmi les médias suivants (journaux, radio, télévision, Internet, réseaux sociaux), lequel utilisez-vous le plus pour vous informer ? Pourquoi ?",
+    "chinese": "在以下媒体中（报纸、广播、电视、互联网、社交网络），你最常用哪个来获取信息？为什么？"
+  },
+  {
+    "number": "05P4S4",
+    "french": "Pour bien s'intégrer dans un pays étranger, est-il nécessaire de nouer des relations avec les habitants ? Qu'en pensez-vous ?",
+    "chinese": "为了在外国很好地融入，是否需要与当地居民建立关系？你怎么看？"
+  },
+  {
+    "number": "05P4S5",
+    "french": "Quand on vit à l'étranger avec ses enfants, faut-il leur parler dans la langue du pays d'accueil ou dans la langue d'origine ? Expliquez pourquoi.",
+    "chinese": "当在国外与孩子生活时，应该和他们说移居国的语言还是母语？解释为什么。"
+  },
+  {
+    "number": "05P5S1",
+    "french": "Certaines personnes decides to never watch television. Qu'en pensez-vous ?",
+    "chinese": "有些人决定永远不看电视。你怎么看？"
+  },
+  {
+    "number": "05P5S2",
+    "french": "Selon certaines personnes, les sportifs sont trop bien payé. Êtes-vous d'accord ?",
+    "chinese": "根据一些人的看法，运动员收入过高。你同意吗？"
+  },
+  {
+    "number": "05P5S3",
+    "french": "À votre avis, les enfants passent-ils trop de temps devant les écrans ? Pourquoi ?",
+    "chinese": "你认为孩子花在屏幕上的时间太多吗？为什么？"
+  },
+  {
+    "number": "05P5S4",
+    "french": "Lorsqu'on s'installe dans un nouveau pays, faut-il modifier ses habitudes de vie (alimentation, loisirs, vêtements, etc.) ?",
+    "chinese": "当在新国家定居时，是否需要改变生活方式（饮食、休闲、服装等）？"
+  },
+  {
+    "number": "05P5S5",
+    "french": "Si vous partez vivre au Canada, pensez-vous trouver facilement un emploi ? Pourquoi ?",
+    "chinese": "如果你去加拿大生活，你认为容易找到工作吗？为什么？"
+  },
+  {
+    "number": "05P6S1",
+    "french": "Certains parents choisissent de retirer leurs enfants de l'école pour les instruire à domicile. Qu'en pensez-vous ?",
+    "chinese": "一些父母选择让孩子辍学在家教育。你怎么看？"
+  },
+  {
+    "number": "05P6S2",
+    "french": "Selon vous, qui doit venir en aide aux personnes en difficulté : l'État ou les citoyens ? Qu'en pensez-vous ?",
+    "chinese": "根据你的看法，谁应该帮助有困难的人：国家还是公民？你怎么看？"
+  },
+  {
+    "number": "05P6S3",
+    "french": "Étudier tout en travaillant est compliqué. Êtes-vous d'accord avec cette affirmation ?",
+    "chinese": "边学习边工作很复杂。你同意这个说法吗？"
+  },
+  {
+    "number": "05P6S4",
+    "french": "Le tri des déchets est à la portée de tous. Qu'en pensez-vous ?",
+    "chinese": "垃圾分类人人能做到。你怎么看？"
+  },
+  {
+    "number": "05P6S5",
+    "french": "À votre avis, faut-il interdire l'utilisation du téléphone portable à l'école ? Pourquoi ?",
+    "chinese": "你认为应该禁止在学校使用手机吗？为什么？"
+  },
+  {
+    "number": "05P7S1",
+    "french": "Certains parents offrent de l'argent à leurs enfants lorsqu'ils obtiennent de bons résultats scolaires. Qu'en pensez-vous ?",
+    "chinese": "一些父母在孩子取得好成绩时给他们钱。你怎么看？"
+  },
+  {
+    "number": "05P7S2",
+    "french": "Selon vous, est-il possible de favoriser la croissance économique tout en protégeant l'environnement ?",
+    "chinese": "你认为可能在保护环境的同时促进经济增长吗？"
+  },
+  {
+    "number": "05P7S3",
+    "french": "Peut-on découvrir un pays uniquement grâce aux livres ? Pourquoi ?",
+    "chinese": "能否仅通过书籍了解一个国家？为什么？"
+  },
+  {
+    "number": "05P7S4",
+    "french": "Pour réussir son intégration dans un pays, il faudrait abandonner ses traditions. Qu'en pensez-vous ?",
+    "chinese": "要在个国家成功融入，应该放弃自己的传统。你怎么看？"
+  },
+  {
+    "number": "05P7S5",
+    "french": "Une entreprise doit placer le bien-être de ses employés au premier plan pour bien fonctionner. Qu'en pensez-vous ?",
+    "chinese": "公司必须把员工的福祉放在首位才能良好运作。你怎么看？"
+  },
+  {
+    "number": "05P8S1",
+    "french": "Pense本Vous que les gens cook encore beaucoup aujourd'hui ? Pourquoi ?",
+    "chinese": "你认为现在人们还经常做饭吗？为什么？"
+  },
+  {
+    "number": "05P8S2",
+    "french": "Selon vous, est-il difficile de s'adapter à la vie dans un pays étranger ? Pourquoi ?",
+    "chinese": "你认为适应外国生活困难吗？为什么？"
+  },
+  {
+    "number": "05P8S3",
+    "french": "Avez-vous confiance dans les informations que vous trouvez sur Internet ? Pourquoi ?",
+    "chinese": "你信任在网上找到的信息吗？为什么？"
+  },
+  {
+    "number": "05P8S4",
+    "french": "D'après vous, la famille est-elle ce qu'il y a de plus important dans la vie ?",
+    "chinese": "在你看来，家庭是生命中最重要的吗？"
+  },
+  {
+    "number": "05P8S5",
+    "french": "Pense本Vous que les filles et les garçons devraient recevoir la même éducation ? Pourquoi ?",
+    "chinese": "你认为女孩和男孩应该接受相同的教育吗？为什么？"
+  },
+  {
+    "number": "05P9S1",
+    "french": "Aujourd'hui, grâce à Internet, peut-on avoir des relations à distance aussi fortes que les relations en face à face ? Êtes-vous d'accord ?",
+    "chinese": "今天，由于互联网，是否可以建立与面对面一样牢固的远程关系？你同意吗？"
+  },
+  {
+    "number": "05P9S2",
+    "french": "Les jeunes apprennent-ils les langues étrangères plus facilement que les personnes plus âgées ? Qu'en pensez-vous ?",
+    "chinese": "年轻人是否比老年人更容易学会外语？你怎么看？"
+  },
+  {
+    "number": "05P9S3",
+    "french": "Selon vous, pour quelles raisons certaines personnes ne s'intéressent-elles pas à la politique ?",
+    "chinese": "根据你的看法，为什么有些人对政治不感兴趣？"
+  },
+  {
+    "number": "05P9S4",
+    "french": "Vivre en ville est-il forcément une source de stress ? Êtes-vous d'accord ? Pourquoi ?",
+    "chinese": "在城市生活一定会导致压力吗？你同意吗？为什么？"
+  },
+  {
+    "number": "05P9S5",
+    "french": "Au cours d'une carrière professionnelle, est-il important d'avoir une expérience à l'étranger ? Pourquoi ?",
+    "chinese": "在职业生涯中，有国外经验重要吗？为什么？"
+  }
+]

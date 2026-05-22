@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TCF Canada 口语模拟考试</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎯 TCF Canada 口语模拟考试</h1>
+            <p class="subtitle">TCF Canada Oral Exam Simulator</p>
+        </header>
+
+        <!-- 主菜单 -->
+        <div id="main-menu" class="menu">
+            <div class="menu-card" onclick="showTask2Menu()">
+                <div class="card-icon">📝</div>
+                <h2>Tâche 2</h2>
+                <p>描述并与面试官互动</p>
+                <div class="card-info">
+                    <span>准备: 2分钟</span>
+                    <span>答题: 2.5分钟</span>
+                </div>
+            </div>
+            <div class="menu-card" onclick="showTask3Menu()">
+                <div class="card-icon">🎤</div>
+                <h2>Tâche 3</h2>
+                <p>表达和阐述观点</p>
+                <div class="card-info">
+                    <span>答题: 4.5分钟</span>
+                </div>
+            </div>
+            <div class="menu-card" onclick="showWriting1Menu()">
+                <div class="card-icon">✍️</div>
+                <h2>Écrit 1</h2>
+                <p>写作练习 1 (60-120 mots)</p>
+                <div class="card-info">
+                    <span>时长: 15分钟</span>
+                </div>
+            </div>
+            <div class="menu-card" onclick="showWriting2Menu()">
+                <div class="card-icon">✍️</div>
+                <h2>Écrit 2</h2>
+                <p>写作练习 2 (120-150 mots)</p>
+                <div class="card-info">
+                    <span>时长: 15分钟</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tâche 2 分类选择 -->
+        <div id="task2-categories" class="section hidden">
+            <button class="back-btn" onclick="goBack()">← 返回</button>
+            <h2>Tâche 2 - 选择分类</h2>
+            <div class="category-grid" id="category-grid">
+                <!-- 动态加载分类 -->
+            </div>
+        </div>
+
+        <!-- Tâche 2 题目列表 -->
+        <div id="task2-topics" class="section hidden">
+            <button class="back-btn" onclick="goBack()">← 返回分类</button>
+            <h2 id="category-title">题目列表</h2>
+            <div class="topic-list" id="topic-list">
+                <!-- 动态加载题目 -->
+            </div>
+        </div>
+
+        <!-- Tâche 2 考试界面 -->
+        <div id="task2-exam" class="section hidden">
+            <div class="exam-header">
+                <h2 id="exam-title">Tâche 2 考试</h2>
+                <span id="exam-timer" class="timer">00:00</span>
+            </div>
+            <div class="exam-content">
+                <div class="question-display" id="question-display">
+                    <p class="french-text" id="french-text"></p>
+                    <p class="chinese-text" id="chinese-text"></p>
+                </div>
+                <div class="phase-indicator" id="phase-indicator">
+                    <span class="phase current" id="phase-playing">🔊 播放中</span>
+                    <span class="phase" id="phase-preparing">⏳ 准备中</span>
+                    <span class="phase" id="phase-answering">🎤 答题中</span>
+                </div>
+                <div class="controls">
+                    <button id="play-btn" class="btn-primary" onclick="playQuestion()">🔊 播放题目</button>
+                    <button id="start-btn" class="btn-success hidden" onclick="startPreparation()">开始准备</button>
+                    <button id="answer-btn" class="btn-warning hidden" onclick="startAnswering()">🎤 开始答题</button>
+                    <button id="submit-btn" class="btn-danger hidden" onclick="submitAnswer()">📤 提交</button>
+                    <button id="show-translation-btn" class="btn-info hidden" onclick="showTask2Translation()">🌐 查看翻译</button>
+                </div>
+                <div class="record-area">
+                    <div class="record-status" id="record-status">等待开始...</div>
+                    <textarea id="answer-text" placeholder="你的回答将自动转为文字..."></textarea>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tâche 2 自定义输入 -->
+        <div id="task2-custom-input" class="section hidden">
+            <button class="back-btn" onclick="goBack()">← 返回</button>
+            <h2>✏️ Tâche 2 - 自定义题目</h2>
+            <p class="hint">请粘贴一段法语题目文本</p>
+            <textarea id="task2-custom-text" class="custom-input-textarea" placeholder="在此粘贴法语题目..."></textarea>
+            <div class="custom-input-actions">
+                <button class="btn-primary" onclick="startTask2CustomExam()">▶ 开始考试</button>
+            </div>
+        </div>
+
+        <!-- Tâche 3 考试界面 -->
+        <div id="task3-exam" class="section hidden">
+            <div class="exam-header">
+                <h2>Tâche 3 考试</h2>
+                <span id="task3-timer" class="timer">00:00</span>
+            </div>
+            <div class="exam-content">
+                <div class="question-display" style="display:none;">
+                    <p class="french-text" id="task3-french-text" style="display:none;"></p>
+                    <p class="chinese-text" id="task3-chinese-text" style="display:none;"></p>
+                </div>
+                <div class="phase-indicator">
+                    <span class="phase current" id="task3-phase-playing">🔊 播放题目</span>
+                    <span class="phase" id="task3-phase-answering">🎤 答题中</span>
+                </div>
+                <div class="controls">
+                    <button id="task3-play-btn" class="btn-primary" onclick="playTask3Question()">🔊 播放题目</button>
+                    <button id="task3-answer-btn" class="btn-warning hidden" onclick="startTask3Answering()">🎤 开始答题</button>
+                    <button id="task3-submit-btn" class="btn-danger hidden" onclick="submitTask3Answer()">📤 提交</button>
+                    <button id="task3-show-question-btn" class="btn-info hidden" onclick="showTask3Question()">📖 查看题目</button>
+                    <button id="task3-show-translation-btn" class="btn-info hidden" onclick="showTask3Translation()">🌐 查看翻译</button>
+                </div>
+                <div class="record-area">
+                    <div class="record-status" id="task3-record-status">等待开始...</div>
+                    <textarea id="task3-answer-text" placeholder="你的回答将自动转为文字..."></textarea>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tâche 3 自定义输入 -->
+        <div id="task3-custom-input" class="section hidden">
+            <button class="back-btn" onclick="goBack()">← 返回</button>
+            <h2>✏️ Tâche 3 - 自定义题目</h2>
+            <p class="hint">请粘贴一段法语题目文本</p>
+            <textarea id="task3-custom-text" class="custom-input-textarea" placeholder="在此粘贴法语题目..."></textarea>
+            <div class="custom-input-actions">
+                <button class="btn-primary" onclick="startTask3CustomExam()">▶ 开始考试</button>
+            </div>
+        </div>
+
+        <!-- Écrit 1 自定义输入 -->
+        <div id="writing1-custom-input" class="section hidden">
+            <button class="back-btn" onclick="goBack()">← 返回</button>
+            <h2>✍️ Écrit 1 - 自定义题目</h2>
+            <p class="hint">请粘贴一段法语题目文本</p>
+            <textarea id="writing1-custom-text" class="custom-input-textarea" placeholder="在此粘贴法语题目..."></textarea>
+            <div class="custom-input-actions">
+                <button class="btn-primary" onclick="startWriting1Exam()">▶ 开始考试</button>
+            </div>
+        </div>
+
+        <!-- Écrit 2 自定义输入 -->
+        <div id="writing2-custom-input" class="section hidden">
+            <button class="back-btn" onclick="goBack()">← 返回</button>
+            <h2>✍️ Écrit 2 - 自定义题目</h2>
+            <p class="hint">请粘贴一段法语题目文本</p>
+            <textarea id="writing2-custom-text" class="custom-input-textarea" placeholder="在此粘贴法语题目..."></textarea>
+            <div class="custom-input-actions">
+                <button class="btn-primary" onclick="startWriting2Exam()">▶ 开始考试</button>
+            </div>
+        </div>
+
+        <!-- Écrit 1 考试界面 -->
+        <div id="writing1-exam" class="section hidden">
+            <div class="exam-header">
+                <h2>Écrit 1</h2>
+                <span id="writing1-timer" class="timer">15:00</span>
+            </div>
+            <div class="exam-content">
+                <div class="question-display">
+                    <p class="french-text" id="writing1-question-text"></p>
+                </div>
+                <div class="record-area">
+                    <textarea id="writing1-answer" placeholder="在此输入你的法语写作..." readonly></textarea>
+                    <div class="word-count-footer">
+                        <span class="word-count-hint">60 mots minimum / 120 mots maximum</span>
+                        <span>字数: <strong id="writing1-word-count" class="word-count-value">0</strong> mots</span>
+                    </div>
+                </div>
+                <div class="controls">
+                    <button id="writing1-start-btn" class="btn-success" onclick="startWriting1()">▶ 开始答题</button>
+                    <button id="writing1-submit-btn" class="btn-danger hidden" onclick="submitWriting1()">📤 提交</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Écrit 2 考试界面 -->
+        <div id="writing2-exam" class="section hidden">
+            <div class="exam-header">
+                <h2>Écrit 2</h2>
+                <span id="writing2-timer" class="timer">15:00</span>
+            </div>
+            <div class="exam-content">
+                <div class="question-display">
+                    <p class="french-text" id="writing2-question-text"></p>
+                </div>
+                <div class="record-area">
+                    <textarea id="writing2-answer" placeholder="在此输入你的法语写作..." readonly></textarea>
+                    <div class="word-count-footer">
+                        <span class="word-count-hint">120 mots minimum / 150 mots maximum</span>
+                        <span>字数: <strong id="writing2-word-count" class="word-count-value">0</strong> mots</span>
+                    </div>
+                </div>
+                <div class="controls">
+                    <button id="writing2-start-btn" class="btn-success" onclick="startWriting2()">▶ 开始答题</button>
+                    <button id="writing2-submit-btn" class="btn-danger hidden" onclick="submitWriting2()">📤 提交</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- AI 分析结果 -->
+        <div id="ai-result" class="section hidden">
+            <button class="back-btn" onclick="goToMainMenu()">🏠 返回主页</button>
+            <h2>📊 AI 分析结果</h2>
+            <div class="result-container">
+                <div class="result-section">
+                    <h3>🎯 题目回顾</h3>
+                    <p id="result-question"></p>
+                </div>
+                <div class="result-section">
+                    <h3>📝 你的回答</h3>
+                    <p id="result-answer"></p>
+                </div>
+                <div class="result-section">
+                    <h3>💡 AI 建议的20个问题</h3>
+                    <div id="ai-questions"></div>
+                </div>
+                <div class="result-section">
+                    <h3>⭐ 回答评估</h3>
+                    <div id="ai-evaluation"></div>
+                </div>
+            </div>
+            <button class="btn-primary" onclick="goToMainMenu()">再做一次</button>
+            <button class="btn-success" onclick="downloadAnswer()">📥 保存到本地</button>
+        </div>
+
+        <!-- 自定义题目分类选择弹窗 -->
+        <div id="custom-category-modal" class="modal hidden">
+            <div class="modal-content">
+                <h3>📂 选择分类</h3>
+                <p>请为自定义的题目选择一个分类</p>
+                <div class="category-select-grid" id="category-select-grid">
+                    <!-- 动态加载分类按钮 -->
+                </div>
+                <div class="modal-buttons">
+                    <button class="btn-secondary" onclick="skipCustomCategory()">跳过</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- AI 配置弹窗 -->
+        <div id="ai-config-modal" class="modal hidden">
+            <div class="modal-content">
+                <h3>⚙️ AI 分析配置</h3>
+                <p>请输入硅基流动API Key（免费额度可用）</p>
+                <input type="text" id="api-key-input" placeholder="sk-xxxxxxxxxxxxxxxx">
+                <p class="hint">获取API Key: <a href="https://siliconflow.cn" target="_blank">硅基流动</a></p>
+                <div class="modal-buttons">
+                    <button class="btn-primary" onclick="saveApiKey()">保存</button>
+                    <button class="btn-secondary" onclick="skipAiAnalysis()">跳过AI分析</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Loading -->
+        <div id="loading" class="loading hidden">
+            <div class="spinner"></div>
+            <p>加载中...</p>
+        </div>
+    </div>
+
+    <script src="js/app.js?v=20260520"></script>
+</body>
+</html>

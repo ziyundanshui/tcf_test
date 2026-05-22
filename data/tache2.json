@@ -1,0 +1,1002 @@
+[
+  {
+    "number": "02P1S1",
+    "french": "Je suis un(e) voisin(e). Je prépare la fête des voisins pour le week-end prochain. Vous souhaitez y assister et vous me posez des questions sur l'organisation (lieu, horaires, nourriture à apporter, etc.).",
+    "chinese": "我是一位邻居。我正在准备下周的邻里节。您想参加，向我提问关于组织的问题（地点、时间、需要带的食物等）。"
+  },
+  {
+    "number": "02P1S2",
+    "french": "Je suis un(e) ami(e). Je vais souvent en vacances dans une station de ski au Canada. Ce type de voyage vous intéresse et vous me posez des questions pour savoir si cela pourrait vous convenir (destination, hébergement, activités, etc.).",
+    "chinese": "我是一位朋友。我经常去加拿大的滑雪场度假。这种旅行方式您感兴趣，向我提问以便知道是否适合您（目的地、住宿、活动等）。"
+  },
+  {
+    "number": "02P1S3",
+    "french": "Je suis un(e) voisin(e). Je me déplace au travail à vélo chaque jour. Vous souhaitez adopter ce mode de transport en ville et vous me demandez des renseignements pour savoir si c'est adapté (points positifs, budget, sécurité, etc.).",
+    "chinese": "我是一位邻居。我每天骑自行车上班。您想在城市采用这种交通方式，向我询问信息以便知道是否适合（优点、预算、安全等）。"
+  },
+  {
+    "number": "02P1S4",
+    "french": "Je suis employé(e) à l'office de tourisme de Vancouver. Vous souhaitez aller dans un musée et vous me demandez des informations sur les musées de la ville (types, tarifs, heures d'ouverture, etc.).",
+    "chinese": "我在温哥华旅游办公室工作。您想去博物馆，向我询问关于城市博物馆的信息（类型、票价、开放时间等）。"
+  },
+  {
+    "number": "02P1S5",
+    "french": "Je suis un(e) collègue. Je fais du télétravail quelques jours chaque semaine. Vous souhaitez en savoir plus et vous me posez des questions sur mon travail à domicile (planning, matériel, organisation, etc.).",
+    "chinese": "我是一位同事。我每周几天在家工作。您想知道更多，向我提问关于我在家工作的问题（计划、设备、组织等）。"
+  },
+  {
+    "number": "02P2S1",
+    "french": "Je suis un(e) ami(e) et je dois m'absenter pendant le week-end. Je vous demande de veiller sur ma fille de 3 ans. Vous la connaissez un peu, mais vous n'êtes pas très proches. Je vous donne des explications pour bien s'occuper d'elle. Vous me demandez des informations sur ses habitudes (repas, jeux, sommeil, etc.).",
+    "chinese": "我是一位朋友，我周末必须外出。我请您照顾我3岁的女儿。您和她不太熟，我给您解释如何好好照顾她。您向我询问关于她习惯的信息（餐食、游戏、睡眠等）。"
+  },
+  {
+    "number": "02P2S2",
+    "french": "Je suis un(e) collègue et je vous suggère d'assister ensemble à un spectacle. Vous me demandez des informations sur le spectacle (type, lieu, heure) et sur les détails pratiques de la sortie (transport, participants, etc.).",
+    "chinese": "我是一位同事，建议您一起去看演出。您向我询问关于演出的信息（类型、地点、时间）以及出行的实际细节（交通、参与者等）。"
+  },
+  {
+    "number": "02P2S3",
+    "french": "Je suis employé(e) au service culturel de la mairie. Vous voulez vous informer sur les différentes activités culturelles de la ville (activities sportives, ateliers, musées, spectacles, etc.). Vous m'interrogez sur les détails pratiques (nature des activités, fréquence, tarifs, durée, etc.).",
+    "chinese": "我在市政文化服务部门工作。您想了解城市的各种文化活动（体育活动、工作坊、博物馆、演出等）。您向我询问实际细节（活动性质、频率、票价、时长等）。"
+  },
+  {
+    "number": "02P2S4",
+    "french": "Je suis employé(e) dans une agencia de voyages. Vous êtes client(e) et vous cherchez des idées pour un voyage au Canada. Vous m'interrogez afin d'obtenir des détails (lieux à visiter, prix, logement, activités, etc.).",
+    "chinese": "我在旅行社工作。您是客户，正在为加拿大旅行寻找想法。您向我询问获取细节（要参观的地方、价格、住宿、活动等）。"
+  },
+  {
+    "number": "02P2S5",
+    "french": "Vous êtes en déplacement en voiture au Canada et votre véhicule ne fonctionne plus. Vous appelez votre assurance afin de connaître les services proposés (assistance, réparations, retour, etc.). Je suis l'agent d'assurance chargé de vous informer.",
+    "chinese": "您在加拿大开车出行，您的车坏了。您打电话给保险公司了解提供的服务（援助、维修、返回等）。我是负责告知您的保险代理人。"
+  },
+  {
+    "number": "02P3S1",
+    "french": "Je suis un(e) collègue et j'ai effectué un court séjour dans une région canadienne. Vous me demandez des informations sur mon expérience (sites visités, type de logement, activités réalisées, etc.).",
+    "chinese": "我是一位同事，在加拿大某个地区进行了短期停留。您向我询问关于我经历的信息（参观的地方、住宿类型、进行的活动等）。"
+  },
+  {
+    "number": "02P3S2",
+    "french": "Je suis un(e) collègue. Vous vous êtes récemment installé au Canada et vous m'interrogez sur le système de santé canadien (docteurs, établissements de soins, congés maladie, médicaments, etc.).",
+    "chinese": "我是一位同事。您刚在加拿大安家，向我询问加拿大医疗系统的问题（医生、医疗机构、病假、药品等）。"
+  },
+  {
+    "number": "02P3S3",
+    "french": "Je travaille dans un bureau de tourisme. Vous souhaitez visiter un parc de loisirs (aquarium, zoo, parc naturel). Vous me demandez des renseignements (heures d'ouverture, prix, services de restauration, etc.).",
+    "chinese": "我在旅游办公室工作。您想参观游乐园（水族馆、动物园、自然公园）。您向我询问信息（开放时间、价格、餐饮服务等）。"
+  },
+  {
+    "number": "02P3S4",
+    "french": "Je suis employé(e) dans une agencia touristique au Canada. Vous prévoyez une croisière et vous me demandez des informations (coûts, durée, animations proposées, etc.).",
+    "chinese": "我在加拿大一家旅行社工作。您计划乘船游览，向我询问信息（费用、时长、提供的娱乐活动等）。"
+  },
+  {
+    "number": "02P3S5",
+    "french": "Vous venez voir un logement en location. Je suis l'ancien locataire. Vous me demandez des informations sur l'immeuble, le voisinage, la présence d'un gardien et le secteur.",
+    "chinese": "您来看待租的房产。我是之前的租客。您向我询问关于大楼、邻居、是否有管理员以及社区的信息。"
+  },
+  {
+    "number": "02P4S1",
+    "french": "Je produis des fruits et légumes biologiques. Je les vends directement aux particuliers. Vous êtes intéressé(e) et vous me posez des questions pour connaître les prix, les produits, la livraison, etc.",
+    "chinese": "我生产有机水果和蔬菜。我直接卖给个人。您感兴趣，向我提问了解价格、产品、配送等。"
+  },
+  {
+    "number": "02P4S2",
+    "french": "Je suis un(e) ami(e) et je m'engage dans une association qui soutient les personnes âgées. Vous souhaitez en savoir plus et vous me posez des questions (type d'activities, public concerné, comment s'inscrire, etc.).",
+    "chinese": "我是一位朋友，参与一个支持老年人的协会。您想知道更多，向我提问（活动类型、目标人群、如何注册等）。"
+  },
+  {
+    "number": "02P4S3",
+    "french": "Je suis un(e) collègue. J'ai passé dix ans au Canada. Vous pensez partir vivre à Ottawa. Vous me posez des questions sur mon expérience d'intégration (se loger, travailler, s'adapter à la culture, etc.).",
+    "chinese": "我是一位同事。我在加拿大过了十年。您考虑去渥太安家生活。您向我提问关于我融入的经验（找房、工作、适应文化等）。"
+  },
+  {
+    "number": "02P4S4",
+    "french": "Je suis un(e) voisin(e). J'ai visité le zoo le week-end dernier. Vous pensez y aller en famille. Vous me posez des questions pour préparer votre sortie (jour, animaux à voir, prix, etc.).",
+    "chinese": "我是一位邻居。我上周末去了动物园。您想全家去，向我提问准备您的出行（日期、要看的动物、价格等）。"
+  },
+  {
+    "number": "02P4S5",
+    "french": "Je suis employé(e) dans une agencia de voyages. Vous souhaitez partir au Canada pour profiter des sports d'hiver. Vous me posez des questions (activities, hébergements, tarifs, etc.).",
+    "chinese": "我在旅行社工作。您想去加拿大享受冬季运动，向我提问（活动、住宿、价格等）。"
+  },
+  {
+    "number": "02P5S1",
+    "french": "Je propose mes services de cuisine à domicile. Vous organisez un dîner familial et vous me demandez des renseignements concernant mes services (menus proposés, prix, équipements, etc.).",
+    "chinese": "我提供上门烹饪服务。您在组织家庭晚餐，向我询问关于我服务的信息（提供的菜单、价格、设备等）。"
+  },
+  {
+    "number": "02P5S2",
+    "french": "Je suis un(e) voisin(e) et je prends souvent la voiture pour mes déplacements. Je vous suggère de faire du covoiturage ensemble. Vous êtes intéressé(e) et vous me demandez des précisions (horaires, coût, organisation, etc.).",
+    "chinese": "我是一位邻居，经常开车出行。我建议您一起拼车。您感兴趣，向我询问详细信息（时间、成本、组织等）。"
+  },
+  {
+    "number": "02P5S3",
+    "french": "Je suis employé(e) à l'accueil d'une école de musique. Vous désirez suivre des cours et vous me demandez des renseignements (tarifs, horaires, instruments, etc.).",
+    "chinese": "我在音乐学校接待处工作。您想上课，向我询问信息（价格、时间、乐器等）。"
+  },
+  {
+    "number": "02P5S4",
+    "french": "Je suis employé(e) à l'accueil d'un centre sportif. Vous desirez vous inscrire et vous me demandez des informations sur les différents sports disponibles (prix, disciplines, horaires, etc.).",
+    "chinese": "我在体育中心接待处工作。您想报名，向我询问关于各种可用运动的信息（价格、项目、时间等）。"
+  },
+  {
+    "number": "02P5S5",
+    "french": "Je suis employé(e) à la réception d'un hôtel. Vous souhaitez faire une réservation et vous me demandez des renseignements (type de chambre, services, tarifs, etc.).",
+    "chinese": "我在酒店接待处工作。您想预订，向我询问信息（房间类型、服务、价格等）。"
+  },
+  {
+    "number": "02P6S1",
+    "french": "Vous passez vos vacances au Canada et vous voulez aller au cinéma. Votre ami(e), employé(e) dans ce cinéma, peut vous renseigner sur les films à l'affiche, les heures des séances et les prix. Vous lui demandez des précisions pour faire votre choix.",
+    "chinese": "您在加拿大度假，想去看电影。您在那家电影院工作的朋友可以告诉您正在上映的电影、放映时间和价格。您向他询问详细信息以便做出选择。"
+  },
+  {
+    "number": "02P6S2",
+    "french": "Un(e) ami(e) vient de passer des vacances au bord de la mer. Vous souhaitez préparer un séjour semblable et vous lui demandez des informations (lieu, activités possibles, coût du voyage, etc.).",
+    "chinese": "一位朋友刚在海边度假结束。您想准备一个类似的假期，向他询问信息（地点、可能的活动、旅行费用等）。"
+  },
+  {
+    "number": "02P6S3",
+    "french": "Vous devez rédiger un article sur un livre pour le magazine de votre association littéraire. Afin de trouver des idées, vous échangez avec un(e) ami(e) francophone au sujet de ses lectures récentes.",
+    "chinese": "您需要为文学协会的杂志写一篇关于一本书的文章。为了寻找灵感，您与一位法语区朋友谈论他最近的阅读。"
+  },
+  {
+    "number": "02P6S4",
+    "french": "Votre ami(e) a pris part à une émission de télévision. Puisque vous souhaitez tenter la même expérience, vous lui demandez des informations (procédure d'inscription, l'organisation, l'intérêt de cette expérience, etc.).",
+    "chinese": "您的朋友参加了电视节目。因为您也想尝试同样的体验，向他询问信息（注册程序、组织、这次体验的兴趣等）。"
+  },
+  {
+    "number": "02P6S5",
+    "french": "Vous arrivez dans une nouvelle ville et vous souhaitez vous renseigner sur les transports publics. Vous vous adressez à un(e) employé(e) pour obtenir des renseignements (moyens de transport, horaires, prix, etc.).",
+    "chinese": "您到达一个新城市，想了解公共交通。您向一位员工询问信息（交通方式、时间、价格等）。"
+  },
+  {
+    "number": "02P7S1",
+    "french": "Je suis un(e) ami(e) canadien(ne). Vous réalisez un sondage sur mes activités pendant le week-end au Canada. Vous me posez des questions (mes occupations, les lieux que je visite, le moment, les personnes qui m'accompagnent, etc.).",
+    "chinese": "我是一位加拿大朋友。您正在对我的周末活动进行调查。您向我提问（我的活动、我参观的地方、时间、陪伴我的人等）。"
+  },
+  {
+    "number": "02P7S2",
+    "french": "Je suis un(e) ami(e). Je viens de me marier au Canada. Vous me posez des questions afin de comparer le mariage dans votre pays et celui au Canada (coutumes, préparation, invités, etc.).",
+    "chinese": "我是一位朋友。我刚在加拿大结婚。您向我提问以便比较您国家和加拿大的婚礼（习俗、准备、客人等）。"
+  },
+  {
+    "number": "02P7S3",
+    "french": "Je suis un(e) ami(e) francophone. J'ai pris part à une compétition sportive. Vous souhaitez en savoir plus et vous me posez des questions sur mon expérience et sur mon entraînement pour une prochaine compétition.",
+    "chinese": "我是一位法语区朋友。我参加了一项体育比赛。您想知道更多，向我提问关于我的经历和为下次比赛训练的情况。"
+  },
+  {
+    "number": "02P7S4",
+    "french": "Je suis un(e) collègue. Vous êtes en voyage professionnel au Canada. Vous m'interrogez pour découvrir la manière dont les Canadiens passent leurs soirées (endroits, activités, habitudes, etc.).",
+    "chinese": "我是一位同事。您在加拿大商务旅行。我询问以便发现加拿大人如何度过晚上（地方、活动、习惯等）。"
+  },
+  {
+    "number": "02P7S5",
+    "french": "Je suis un(e) ami(e). J'ai fait un voyage en famille dans une ville francophone. Vous souhaitez en savoir plus et vous me posez des questions concernant ce voyage (activities, dépenses, organisation, préparatifs, etc.).",
+    "chinese": "我是一位朋友。我在一个法语城市进行了家庭旅行。您想知道更多，向我提问关于这次旅行的问题（活动、支出、组织、准备等）。"
+  },
+  {
+    "number": "02P8S1",
+    "french": "Je suis votre ami(e). Vous venez d'arriver au Canada et vous recherchez un logement. Je peux vous proposer une chambre à partager dans mon appartement. Posez-moi vos questions.",
+    "chinese": "我是您的朋友。您刚到加拿大，正在找住宿。我可以提供我公寓的一间共享房间向我提问。"
+  },
+  {
+    "number": "02P8S2",
+    "french": "Je suis votre ami(e). J'ai récemment commencé un nouveau poste. Posez-moi des questions sur cette expérience professionnelle.",
+    "chinese": "我是您的朋友。我最近开始了新职位，向我提问关于这段职业经历。"
+  },
+  {
+    "number": "02P8S3",
+    "french": "Je suis l'assistante de votre médecin de famille. Comme il est en vacances et qu'un autre médecin le remplace, vous pouvez me poser des questions pour obtenir des informations.",
+    "chinese": "我是您的家庭医生的助理。因为他在度假，另一位医生代替他，您可以向我提问获取信息。"
+  },
+  {
+    "number": "02P8S4",
+    "french": "Je suis votre ami(e) et je possède un blog. Vous voulez voyager et vous cherchez des conseils pour créer un blog. Posez-moi toutes vos questions.",
+    "chinese": "我是您的朋友拥有一个博客。您想旅行，正在寻找创建博客的建议，向我提问所有问题。"
+  },
+  {
+    "number": "02P8S5",
+    "french": "Je suis votre voisin(e). Vous venez d'arriver au Canada et vous voulez préparer l'anniversaire de votre conjoint(e), vous me posez des questions.",
+    "chinese": "我是您的邻居。您刚到加拿大，想为您配偶准备生日，向我提问。"
+  },
+  {
+    "number": "02P9S1",
+    "french": "Je suis enseignant de guitare. Vous êtes intéressé(e) par mes leçons. Vous me interrogez sur le déroulement des cours (emplois du temps, prix, genres musicaux, etc.).",
+    "chinese": "我是吉他老师。您对我的课程感兴趣，向我询问课程安排（时间表、价格、音乐类型等）。"
+  },
+  {
+    "number": "02P9S2",
+    "french": "Je suis votre collègue. Je loue ma maison pendant les vacances d'été. Vous souhaitez la louer et vous me renseignez sur le logement (nombre de chambres, environnement, tarif, etc.).",
+    "chinese": "我是一位同事。夏天度假时我出租我的房子。您想租，向我询问关于房子的情况（房间数量、环境、租金等）。"
+  },
+  {
+    "number": "02P9S3",
+    "french": "Je suis un(e) ami(e). Je travaille au sein d'une association. Vous souhaitez en savoir plus et vous m'interrogez sur ce que je fais (rôle, tâches, temps de travail, etc.).",
+    "chinese": "我是一位朋友。我在协会工作。您想知道更多，向我询问我做什么（角色、任务、工作时间等）。"
+  },
+  {
+    "number": "02P9S4",
+    "french": "Je suis un(e) collègue. Vous commencez aujourd'hui dans une entreprise canadienne. Vous m'interrogez sur l'organisation de l'entreprise (équipes, structure, repas, etc.).",
+    "chinese": "我是一位同事。您今天开始在一家加拿大公司工作。我询问关于公司组织（团队结构、膳食等）。"
+  },
+  {
+    "number": "02P9S5",
+    "french": "Je suis employé(e) au secrétariat d'une université à Calgary. Vous souhaitez suivre des cours de langues pour adultes. Vous me demandez des informations sur les formations offertes (langues, coûts, emplois du temps, etc.).",
+    "chinese": "我在卡尔加里一所大学的秘书处工作。您想参加成人语言课程，向我询问关于提供的培训（语言、成本、时间表等）。"
+  },
+  {
+    "number": "02P10S1",
+    "french": "Je suis l'un(e) de vos voisin(e)s. Vous avez récemment emménagé dans la résidence et nous nous rencontrons dans l'ascenseur. Vous me demandez des informations sur le quartier (les voisins, les commerces, les activités, l'atmosphère, etc.).",
+    "chinese": "我是您的邻居之一。您最近搬进住宅区，我们在电梯里相遇。您向我询问关于社区的信息（邻居、商店、活动、氛围等）。"
+  },
+  {
+    "number": "02P10S2",
+    "french": "Je travaille dans une agencia immobilière. Vous cherchez à réserver un chalet au bord de la mer pour vos vacances. Vous me demandez des informations (tarif, installations, dates libres et les conditions, etc.).",
+    "chinese": "我在房地产公司工作。您想为假期预订海边的木屋，向我询问信息（价格、设施、可用日期和条件等）。"
+  },
+  {
+    "number": "02P10S3",
+    "french": "Je suis l'un(e) de vos voisin(e)s. Vous êtes récemment arrivé(e) au Canada et vous souhaitez inscrire vos enfants dans une école. Vous me demandez des renseignements (niveaux, matières proposées, horaires, coûts, etc.).",
+    "chinese": "我是您的邻居之一。您刚到加拿大，想让孩子入学，向我询问信息（年级、提供的科目、时间、费用等）。"
+  },
+  {
+    "number": "02P10S4",
+    "french": "Je suis un(e) collègue. Je vous offre une chambre dans une colocation et vous êtes intéressé(e). Vous me demandez des renseignements concernant l'appartement (prix du loyer, nombre de pièces, colocataires, règles, etc.).",
+    "chinese": "我是一位同事。我在合租公寓给您一间房，您感兴趣。您向我询问关于公寓的信息（租金、房间数、合租者、规则等）。"
+  },
+  {
+    "number": "02P10S5",
+    "french": "Je suis à l'accueil d'un centre de danse. Vous voulez vous inscrire à des cours. Vous me demandez des informations (styles de danse, horaires, prix, niveaux, etc.).",
+    "chinese": "我在舞蹈中心接待处。您想报名上课，向我询问信息（舞蹈类型、时间、价格、级别等）。"
+  },
+  {
+    "number": "02P11S1,03P5S1",
+    "french": "Je suis votre ami(e) et je vous invite à assister à un concert avec moi. Vous souhaitez en savoir plus et vous me posez des questions sur le concert (genre de musique, endroit, date, etc.).",
+    "chinese": "我是您的朋友，邀请您和我一起听音乐会。您想知道更多，向我提问关于音乐会的问题（音乐类型、地点、日期等）。"
+  },
+  {
+    "number": "02P11S2,03P5S2",
+    "french": "Je suis votre ami(e). J'ai participé à un atelier de cuisine. Vous êtes intéressé(e) à y assister. Vous me demandez des informations sur cet atelier (tarifs, horaires, programme, etc.).",
+    "chinese": "我是您的朋友。我参加了烹饪研讨会。您感兴趣想参加。您向我询问关于这个研讨会 的信息（价格、时间安排、课程等）。"
+  },
+  {
+    "number": "02P11S3,03P5S3",
+    "french": "Je suis votre collègue de travail. Vous venez d'arriver à Toronto. Vous voulez organiser votre anniversaire dans un bon restaurant. Vous me posez des questions concernant les restaurants en ville (style culinaire, prix, ambiance, etc.).",
+    "chinese": "我是您的同事。您刚到多伦多。您想在一家好的餐厅组织生日聚会。您向我提问关于城里餐厅的问题（烹饪风格、价格、氛围等）。"
+  },
+  {
+    "number": "02P11S4,03P5S4",
+    "french": "Je suis votre voisin(e). Vous venez de vous installer à Edmonton. Vous désirez inscrire vos enfants à l'école. Vous me demandez des renseignements sur les écoles du quartier (emplacement, enseignants, activités, etc.).",
+    "chinese": "我是您的邻居。您刚在埃德蒙顿安家。您想让孩子入学。您向我询问关于社区学校的信息（位置、教师、活动等）。"
+  },
+  {
+    "number": "02P11S5,03P5S5",
+    "french": "Je fais partie du service des transports en commun de la ville. Vous venez d'arriver ici. Vous souhaitez vous renseigner et vous me posez des questions sur les moyens de transport, les prix, les horaires, etc.",
+    "chinese": "我是城市公共交通服务部门的一员。您刚到这里。您想了解信息，向我提问关于交通方式、价格、时间等的问题。"
+  },
+  {
+    "number": "02P12S1",
+    "french": "Je suis un(e) ami(e) du Québec. Vous venez de vous installer au Québec. Vous allez assister à un mariage au Québec et vous me demandez des informations sur le déroulement (cérémonie, invités, cadeaux, etc.).",
+    "chinese": "我是一位魁北克朋友。您刚在魁北克安家。您要参加魁北克的婚礼，向我询问关于进行情况的信息（仪式、客人、礼物等）。"
+  },
+  {
+    "number": "02P12S2",
+    "french": "Je suis un(e) ami(e). Je m'absente pour les vacances et vous prenez soin de mon chien pendant mon absence. Vous me demandez des informations pour bien vous en occuper (alimentation, soins, sorties, etc.).",
+    "chinese": "我是一位朋友。我外出度假，您在我不在时照顾我的狗。您向我询问好好照顾它的信息（饮食、护理、外出等）。"
+  },
+  {
+    "number": "02P12S3",
+    "french": "Je suis un(e) responsable. Vous allez participer à une formation de deux semaines au Québec dans le cadre professionnel. Vous me demandez des renseignements sur le stage (logement, déplacements, emploi du temps, etc.).",
+    "chinese": "我是一位负责人。您将在魁北克参加为期两周的专业培训。您向我询问关于实习的信息（住宿、交通、时间安排等）。"
+  },
+  {
+    "number": "02P12S4",
+    "french": "Je suis un(e) voisin(e). Vous êtes récemment arrivé(e) dans le quartier et vous cherchez des idées pour sortir le soir. Vous me demandez des informations sur les différentes options (endroits, activités, prix, etc.).",
+    "chinese": "我是一位邻居。您刚到社区，正在寻找晚上外出的想法，向我询问关于各种选择的信息（地点、活动、价格等）。"
+  },
+  {
+    "number": "02P12S5",
+    "french": "Vous possédez un appartement et vous souhaitez trouver un locataire. Mon logement vous attire et vous voulez le louer. Vous me demandez des renseignements pour décider si ma candidature est adaptée (profession, garanties, famille, etc.).",
+    "chinese": "您有一套公寓，想找一个房客。 我的房子吸引您，您想租。您向我询问信息以便决定我的申请是否合适（职业、担保、家庭等）。"
+  },
+  {
+    "number": "02P13S1",
+    "french": "Je travaille dans une agencia qui loue des bicyclettes. Vous désirez en louer une. Vous me demandez des renseignements (modèles disponibles, prix, utilisation, etc.).",
+    "chinese": "我在一家租自行车的公司工作。您想租一辆，向我询问信息（可用型号、价格、使用等）。"
+  },
+  {
+    "number": "02P13S2",
+    "french": "Je suis votre ami(e) canadien(ne). Vous êtes nouvellement arrivé(e) dans ma ville et vous êtes hébergé(e) chez moi. Vous souhaitez vous promener en ville et vous me posez des questions sur les transports publics (types, trajets, horaires, prix, etc.).",
+    "chinese": "我是一位加拿大朋友。您刚到我的城市，住在我家。您想在城里散步，向我提问关于公共交通的问题（类型、路线、时间、价格等）。"
+  },
+  {
+    "number": "02P13S3",
+    "french": "Je suis votre ami(e) francophone. Vous devez rédiger un article sur une ville pour un magazine culturel. Vous cherchez de l'inspiration et vous me posez des questions sur les villes que j'apprécie (loisirs, bâtiments, moyens de transport, etc.).",
+    "chinese": "我是一位法语区朋友。您需要为一本文化杂志写一篇关于城市的文章。您寻找灵感，向我提问关于我喜欢的城市的问题（休闲、建筑、交通方式等）。"
+  },
+  {
+    "number": "02P13S4",
+    "french": "Je suis votre ami(e). Je mets en place un festival musical dans votre ville. Vous voulez y assister et vous me posez des questions pour en savoir plus (calendrier, horaires, artistes, tarifs, etc.).",
+    "chinese": "我是一位朋友。我在您的城市组织一个音乐节。您想参加，向我提问以便了解更多（日程、时间、艺术家、票价等）。"
+  },
+  {
+    "number": "02P13S5",
+    "french": "Je suis votre enseignant(e) de français. Vous allez célébrer le prochain Nouvel An au Canada et vous voulez découvrir leurs façons de célébrer. Vous me demandez des renseignements pour mieux comprendre (endroits, animations, etc.).",
+    "chinese": "我是您的法语老师。您将在加拿大庆祝下一个新年，想了解他们的庆祝方式。您向我询问以便更好地了解（地点、娱乐活动等）。"
+  },
+  {
+    "number": "02P14S1",
+    "french": "Je suis un(e) ami(e). Je dois m'absenter et vous vous occupez de mon animal. Vous me demandez des renseignements (dates, routines, soins nécessaires, etc.).",
+    "chinese": "我是一位朋友。我要外出，您帮我照顾我的动物。您向我询问信息（日期、日常护理、必要护理等）。"
+  },
+  {
+    "number": "02P14S2",
+    "french": "Je suis un(e) ami(e). Chaque semaine, je fais appel à un(e) baby-sitter. Vous souhaitez trouver quelqu'un pour votre enfant et vous me demandez des informations sur cette personne (horaires, prix, compétences, activités proposées, etc.).",
+    "chinese": "我是一位朋友每周都找保姆。您想为您的孩子找人，向我询问关于这个人的信息（时间、价格、能力、提供的活动等）。"
+  },
+  {
+    "number": "02P14S3",
+    "french": "Je suis un(e) voisin(e). Je fais partie d'une agencia qui propose des balades en forêt autour de Toronto. Vous voulez y participer et vous me demandez des informations (parcours, tarifs, niveau demandé, participants, etc.).",
+    "chinese": "我是一位邻居。我属于一家在多伦多周边提供森林徒步的公司。您想参加，向我询问信息（路线、价格、所需级别、参与者等）。"
+  },
+  {
+    "number": "02P14S4",
+    "french": "Je suis un(e) voisin(e)s. Vous venez de vous installer dans l'immeuble et vous souhaitez en savoir plus sur la vie dans l'immeuble (résidents, règlement, parties communes, ambiance, etc.).",
+    "chinese": "我是一位邻居。您刚搬进大楼，想更多地了解大楼生活（居民、规定、公共区域、氛围等）。"
+  },
+  {
+    "number": "02P14S5",
+    "french": "Je fais partie d'une association franco-canadienne. Vous comptez vous installer au Canada et vous me demandez des renseignements sur le mode de vie des Canadiens (emploi, activités, logement, coutumes, etc.).",
+    "chinese": "我属于一个法加协会。您计划在加拿大安家，向我询问关于加拿大人生活方式的信息（工作、活动、住房、习俗等）。"
+  },
+  {
+    "number": "03P1S1",
+    "french": "Je suis un(e) ami(e) francophone. Vous avez pour mission de préparer un article à propos d'un spectacle pour le bulletin de votre association culturelle francophone. Vous voulez trouver des ideas et vous m'interrogez sur les spectacles que j'ai aimés (coût, type, lieu, etc.).",
+    "chinese": "我是一位法语区朋友。您任务是为一本文化协会的期刊准备一篇关于演出的文章。您想找灵感，向我询问我喜欢的演出（费用、类型、地点等）。"
+  },
+  {
+    "number": "03P1S2",
+    "french": "Je suis un(e) collègue et je connais bien la ville de Montréal. Vous allez y séjourner une semaine pour des raisons professionnelles. Vous me demandez des précisions sur les transports publics (heures, prix, organisation, etc.).",
+    "chinese": "我是一位同事，非常了解蒙特利尔。您要因公在那里待一周，向我询问公共交通的详细信息（时间、价格、运营等）。"
+  },
+  {
+    "number": "03P1S3",
+    "french": "Je suis votre enseignant de français. Notre école de langues met en place un jeu pour les étudiants. Vous me demandez des informations pour en savoir davantage sur son organisation (règles, prix, modalités, etc.).",
+    "chinese": "我是您的法语老师。我们语言学校为学生举办一个游戏。您向我询问了解更多关于其组织的信息（规则、价格、方式等）。"
+  },
+  {
+    "number": "03P1S4",
+    "french": "Je suis votre supérieur. Notre entreprise vous offre une opportunité de travail à l'étranger. Avant de prendre votre décision, vous désirez en savoir davantage. Vous m'interrogez sur les détails du poste (missions, salaire, bénéfices, etc.).",
+    "chinese": "我是您的上司。我们公司为您提供国外工作机会。在您做决定之前，您想了解更多。您向我询问职位详情（任务、工资、福利等）。"
+  },
+  {
+    "number": "03P1S5",
+    "french": "Vous souhaitez faire une sortie ce soir, mais vous ne savez pas encore quoi faire. Nous en discutons entre amis et vous me posez des questions pour choisir une activité (endroit, transport, prix, etc.).",
+    "chinese": "您今晚想外出，但还不知道做什么。我们朋友间讨论，您向我提问以便选择活动（地点、交通、价格等）。"
+  },
+  {
+    "number": "03P2S1",
+    "french": "Je suis votre collègue. Vous venez d'intégrer l'entreprise et vous voulez mieux la connaître. Vous souhaitez obtenir des détails sur l'organisation, l'ambiance, la cantine, etc.",
+    "chinese": "我是您的同事。您刚加入公司，想更好地了解公司。您想获取关于组织、氛围、餐厅等的详细信息。"
+  },
+  {
+    "number": "03P2S2",
+    "french": "Je suis un(e) ami(e) et je vous propose de venir à une célébration. Vous êtes nouvellement arrivé(e) au Québec. Vous me demandez des précisions sur l'organisation (horaire, cadeau, habits, etc.).",
+    "chinese": "我是一位朋友，提议您来参加庆祝活动。您刚到魁北克，向我询问关于组织的详细信息（时间、礼物、服装等）。"
+  },
+  {
+    "number": "03P2S3",
+    "french": "Je suis à la réception du club de sport près de chez vous. Vous souhaitez pratiquer une activité mais vous n'avez pas encore choisi. Vous me demandez des informations sur les sports disponibles (horaires, tarifs, équipement, etc.).",
+    "chinese": "我在您家附近的体育俱乐部接待处。您想进行一项活动但还没选择。您向我询问关于可用运动的信息（时间、价格、设备等）。"
+  },
+  {
+    "number": "03P2S4",
+    "french": "Je suis à la réception d'un musée. Vous voulez venir le découvrir avec vos amis. Vous me demandez des informations pour préparer la visite (horaires, tarifs, visites guidées, etc.).",
+    "chinese": "我在博物馆接待处。您想和朋友一起来参观。您向我询问准备参观的信息（时间、价格、导览等）。"
+  },
+  {
+    "number": "03P2S5",
+    "french": "Nous travaillons ensemble. Vous voulez organiser un week-end et je vous recommande une ville que je connais. Vous me demandez des informations (logement, restaurants, sites à découvrir, etc.).",
+    "chinese": "我们一起工作。您想组织周末，我向您推荐一个我熟悉的城市。您向我询问信息（住宿、餐厅、景点等）。"
+  },
+  {
+    "number": "03P3S1",
+    "french": "Je suis un(e) collègue. Je vous offre deux billets pour un spectacle parce que je ne peux finalement pas y assister. Vous me posez des questions pour savoir si ce spectacle peut vous intéressé (date, endroit, type de spectacle, etc.).",
+    "chinese": "我是一位同事。我给您两张演出票因为我最终无法参加。您向我提问以便知道这场演出是否适合您（日期、地点、演出类型等）。"
+  },
+  {
+    "number": "03P3S2",
+    "french": "Je suis un(e) voisin(e). Je vais bientôt partir vivre à l'étranger et je veux vendre mes meubles (table, chaises, télévision, canapé, etc.) avant mon départ. Vous me posez des questions pour obtenir des informations sur ces meubles (prix, état, taille, etc.).",
+    "chinese": "我是一位邻居。我很快要出国生活，想在离开前卖掉我的家具（桌子、椅子、电视、沙发等）。您向我提问获取关于这些家具的信息（价格、状态、尺寸等）。"
+  },
+  {
+    "number": "03P3S3",
+    "french": "Je suis un(e) voisin(e). Vous venez d'arriver au Québec et vous voulez prendre un rendez-vous chez un médecin. Vous me posez des questions pour avoir des informations sur les médecins de la ville (adresse, prix, spécialités, etc.).",
+    "chinese": "我是一位邻居。您刚到魁北克，想预约医生。您向我提问获取关于城市医生的信息（地址、价格、专业等）。"
+  },
+  {
+    "number": "03P3S4",
+    "french": "Je travaille dans un bureau de tourisme au Québec. Vous voulez visiter un parc à thème (aquarium, zoo, réserve naturelle, etc.). Vous me posez des questions pour avoir des informations (horaires, prix, restaurants, etc.).",
+    "chinese": "我在魁北克旅游办公室工作。您想参观主题公园（水族馆、动物园、自然保护区等）。您向我提问获取信息（时间、价格、餐厅等）。"
+  },
+  {
+    "number": "03P3S5",
+    "french": "Je suis employé(e) dans une agencia de location de voitures au Québec. Vous voulez louer une voiture pour vos vacances. Vous me posez des questions pour obtenir des informations (prix, conditions de location, documents nécessaires, etc.).",
+    "chinese": "我在魁北克一家租车公司工作。您想租一辆车度假。您向我提问获取信息（价格、租赁条件、所需文件等）。"
+  },
+  {
+    "number": "03P4S1,04P4S1",
+    "french": "Je suis un(e) ami(e) et je m'en vais en vacances pour un moment. Je vous confie la surveillance de mon appartement durant ce temps. Vous me demandez des précisions (dates, choses à faire, instructions, etc.).",
+    "chinese": "我是一位朋友，要去度假一段时间。在此期间我委托您照看我的公寓，您向我询问细节（日期、需要做的事情、指示等）。"
+  },
+  {
+    "number": "03P4S2,04P4S2",
+    "french": "Je suis un(e) ami(e) et je me suis installé(e) au Québec il y a deux ans. Vous souhaitez vivre à l'étranger et vous me demandez des renseignements sur mon expérience (adaptation, obstacles, changements de mode de vie, etc.).",
+    "chinese": "我是一位朋友，两年前在魁北克安家。您想定居国外，向我询问关于我的经验（适应、障碍、生活方式的改变等）。"
+  },
+  {
+    "number": "03P4S3,04P4S3",
+    "french": "Je suis un(e) voisin(e) et j'enseigne le piano dans une école de musique du quartier. Vous souhaitez prendre des cours et vous me demandez des informations sur l'établissement (types de cours, prix, horaires, etc.).",
+    "chinese": "我是一位邻居，在社区的音乐学校教钢琴。您想上课，向我询问关于学校的信息（课程类型、价格、时间等）。"
+  },
+  {
+    "number": "03P4S4,04P4S4",
+    "french": "Je suis un(e) voisin(e) et j'anime des activités sportives dans une association du quartier. Vous voulez rejoindre mes séances et vous me demandez des informations sur les entraînements (conditions, discipline, horaires, etc.).",
+    "chinese": "我是一位邻居，在社区协会组织体育活动。您想参加我的训练，向我询问关于训练的信息（条件、项目、时间等）。"
+  },
+  {
+    "number": "03P4S5,04P4S5",
+    "french": "Vous avez l'intention de découvrir une région du Québec. Vous venez à l'office du tourisme pour vous informer sur les options d'hébergement (catégories, localisation, tarifs, etc.). Je suis la personne qui vous renseigne.",
+    "chinese": "您想探索魁北克的一个地区。您来旅游办公室了解住宿选择（类别、地点、价格等）。我是为您服务的人。"
+  },
+  {
+    "number": "03P6S1",
+    "french": "Je suis un(e) ami(e) canadien(ne) que vous n'avez pas vu(e) depuis un long moment. Vous vous informez sur ma situation et vous m'interrogez sur ma vie quotidienne (emploi, proches, passe-temps, etc.).",
+    "chinese": "我是您已久未见的一位加拿大朋友。您了解我的情况，向我询问我的日常生活（工作、亲人、爱好等）。"
+  },
+  {
+    "number": "03P6S2",
+    "french": "Je suis un(e) ami(e). J'ai un paquet à envoyer, mais je ne peux pas m'en occuper. Je vous sollicite pour m'aider. Vous me demandez des informations pour vérifier si vous pouvez le prendre en charge (délai, taille du colis, durée de la démarche, etc.).",
+    "chinese": "我是一位朋友。我有一个包裹要寄，但我无法处理。我请您帮忙。您向我询问信息以便确认您是否可以处理（截止日期、包裹尺寸、流程时间等）。"
+  },
+  {
+    "number": "03P6S3",
+    "french": "Je suis un(e) ami(e). Je vous propose de venir célébrer l'anniversaire de ma sœur. Vous me demandez des renseignements sur elle afin de choisir un cadeau approprié (goûts, loisirs, personnalité, etc.).",
+    "chinese": "我是一位朋友。我提议您来庆祝我姐姐的生日。您向我询问关于她的信息以便选择合适的礼物（喜好、爱好、性格等）。"
+  },
+  {
+    "number": "03P6S4",
+    "french": "Je suis un(e) ami(e). Vous avez envie de commencer une série, mais vous êtes indécis(e). Vous me demandez des informations pour faire votre choix (catégorie, acteurs, plateforme de streaming, etc.).",
+    "chinese": "我是一位朋友。您想开始看一部剧，但您犹豫不决。您向我询问信息以便做出选择（类型、演员、流媒体平台等）。"
+  },
+  {
+    "number": "03P6S5",
+    "french": "Vous venez d'emménager au Canada. Je suis un collègue. Vous voulez faire de nouvelles connaissances et vous demandez comment procéder (activities, endroits, sorties, etc.).",
+    "chinese": "您刚搬到加拿大。我是一位同事。您想认识新朋友，询问如何进行（活动、地点、出行等）。"
+  },
+  {
+    "number": "03P7S1",
+    "french": "Je suis chargé(e) de l'accueil dans un centre de loisirs. Vous voulez vous inscrire à une activité (sport, dessin, sculpture, etc.). Vous me demandez des informations sur les cours proposés (tarifs, heures, matériel à prévoir, etc.).",
+    "chinese": "我在休闲中心负责接待。您想报名参加一个活动（运动、绘画、雕塑等）。您向我询问关于课程的信息（价格、时间、需要准备的材料等）。"
+  },
+  {
+    "number": "03P7S2",
+    "french": "Je viens de rejoindre l'équipe et nous nous rencontrons pour la première fois. Vous me posez des questions pour mieux me connaître (poste, situation familiale, loisirs, etc.).",
+    "chinese": "我刚加入团队，我们第一次见面。您向我提问以便更好地了解我（职位、家庭状况、爱好等）。"
+  },
+  {
+    "number": "03P7S3",
+    "french": "Je suis un(e) voisin(e). Vous êtes nouvellement installé(e) au Canada et vous voulez faire de nouvelles rencontres. Vous me posez des questions sur les moyens de se faire des amis (endroits, activités, événements, etc.).",
+    "chinese": "我是一位邻居。您刚在加拿大安家，想认识新朋友。您向我提问关于交友方式的问题（地点、活动、事件等）。"
+  },
+  {
+    "number": "03P7S4",
+    "french": "Je suis installé(e) au Canada mais je vais changer de logement, alors je mets mes affaires en vente. Vous venez d'arriver au Canada et vous cherchez des meubles pour votre logement. Vous me demandez des informations sur les objets à vendre (meubles, électroménager, prix, état, etc.).",
+    "chinese": "我在加拿大安家，但我要换房子，所以我在卖东西。您刚到加拿大，正在为您的房子找家具。您向我询问关于待售物品的信息（家具、家电、价格、状态等）。"
+  },
+  {
+    "number": "03P7S5",
+    "french": "Nous sommes amis(e)s. J'ai fêté mon anniversaire récemment, mais vous n'avez pas pu être présent(e). Vous me demandez des informations sur le déroulement de la fête (activés, invités, cadeaux, ambiance, etc.).",
+    "chinese": "我们是朋友。我最近过了生日，但您没能参加。您向我询问关于聚会进行情况的信息（活动、客人、礼物、氛围等）。"
+  },
+  {
+    "number": "03P8S1",
+    "french": "Je suis un(e) ami(e). Je me suis installé(e) au Canada il y a quelques mois. Vous me demandez des informations sur ma vie là-bas (logement, loisirs, relations, emploi, etc.).",
+    "chinese": "我是一位朋友。我几个月前在加拿大安家。您向我询问关于我在那里的生活（住宿、爱好、人际关系、工作等）。"
+  },
+  {
+    "number": "03P8S2",
+    "french": "Je suis un(e) collègue. J'envisage de changer de service au sein de l'entreprise. Vous me demandez des informations pour savoir ce qui motive ce changement (tâches, horaires, ambiance, collègues, etc.).",
+    "chinese": "我是一位同事。我正在考虑在公司内部换部门。您向我询问是什么促使这一改变的信息（任务、时间、氛围、同事等）。"
+  },
+  {
+    "number": "03P8S3",
+    "french": "Je suis employé(e) dans une agencia de voyages. Vous avez remporté un voyage à la suite d'concours et vous devez choisir votre destination entre Montréal, Dakar, Bruxelles ou Hanoï. Vous me posez des questions sur ces villes (météo, activités, budget, etc.) pour vous décider.",
+    "chinese": "我在旅行社工作。您在比赛中赢得一次旅行，必须在蒙特利尔、达喀尔、布鲁塞尔或河内之间选择目的地。您向我提问关于这些城市的信息（天气、活动、预算等）以便做出决定。"
+  },
+  {
+    "number": "03P8S4",
+    "french": "J'ai mis une annonce car j'ai besoin de quelqu'un pour accompagner mes enfants à l'école. Vous avez répondu et nous avons un rendez-vous. Vous me demandez des informations sur le poste (horaires, école, responsabilités, etc.).",
+    "chinese": "我发布了广告，因为我需要有人陪我的孩子上学。您回复了，我们约了见面。您向我询问关于这个职位的信息（时间、学校、职责等）。"
+  },
+  {
+    "number": "03P8S5",
+    "french": "J'organise un festival de cinéma francophone. Vous êtes en vacances dans ma ville où nous nous sommes croisés. Vous me demandez des informations sur le festival pour savoir si vous allez y assister (dates, programme, horaires, tarifs, etc.).",
+    "chinese": "我在组织法语电影节。您在我的城市度假，我们偶然相遇。您向我询问关于电影节的信息以便决定是否参加（日期、节目、时间、价格等）。"
+  },
+  {
+    "number": "03P9S1",
+    "french": "Je suis un(e) ami(e) et j'habite au Canada depuis longtemps. Vous prévoyez de me rendre visite au mois de décembre. Vous me demandez des informations pour organiser votre voyage et vos bagages (climat, températures, habits, activités possibles, etc.).",
+    "chinese": "我是一位朋友，在加拿大住了很久。您计划12月来看我。您向我询问组织旅行和行李的信息（气候、温度、服装、可进行的活动等）。"
+  },
+  {
+    "number": "03P9S2",
+    "french": "Je suis un(e) collègue et je vous propose de partager mon logement. Vous me demandez des informations sur le logement, les règles à respecter et mon mode de vie afin de décider si vous acceptez.",
+    "chinese": "我是一位同事，提议您共享我的住所。您向我询问关于住所、需遵守的规则和我的生活方式的信息，以便决定是否接受。"
+  },
+  {
+    "number": "03P9S3",
+    "french": "Je suis un(e) ami(e). Vous avez envie d'aller voir un film et vous me demandez des informations sur les films que j'ai vus dernièrement (genre, durée, acteurs, opinion, etc.).",
+    "chinese": "我是一位朋友。您想去看电影，向我询问我最近看过的电影的信息（类型、时长、演员、看法等）。"
+  },
+  {
+    "number": "03P9S4",
+    "french": "Je suis un(e) voisin(e) et je pratique la natation toutes les semaines. Vous souhaitez en savoir plus et vous me demandez des informations sur la piscine où je vais (horaires, prix, équipements, etc.).",
+    "chinese": "我是一位邻居，每周都去游泳。您想知道更多，向我询问关于我去游泳的游泳池的信息（时间、价格、设备等）。"
+  },
+  {
+    "number": "03P9S5",
+    "french": "Je suis employé(e) dans une agencia de voyage. Vous allez voyager au Canada en avion et vous me demandez des informations sur le voyage (enregistrement, bagages, embarquement, services à bord, etc.).",
+    "chinese": "我在旅行社工作。您要坐飞机去加拿大，向我询问关于旅行的信息（值机、行李、登机、机上服务等）。"
+  },
+  {
+    "number": "04P1S1",
+    "french": "Je suis parent d'un élève et nos enfants fréquentent la même école. Vous assistez à la fête de l'école pour la première fois et vous me demandez des informations sur l'événement (programme, horaires, animations, etc.).",
+    "chinese": "我是一位的家长，我们的孩子在同一所学校。您第一次参加学校活动，向我询问关于活动的信息（项目、时间安排、娱乐活动等）。"
+  },
+  {
+    "number": "04P1S2",
+    "french": "Je suis un(e) ami(e) et je vis dans une grande ville. Vous souhaitez louer un logement ici. Vous me demandez des informations (offres disponibles, prix, quartier, etc.).",
+    "chinese": "我是一位朋友，住在一座大城市。您想在这里租房，向我询问信息（可用房源、价格、社区等）。"
+  },
+  {
+    "number": "04P1S3",
+    "french": "Je suis employé(e) dans un club de sport. Vous souhaitez vous inscrire à une activité physique. Vous me demandez des renseignements pour faire votre choix (sports disponibles, horaires, coût, etc.).",
+    "chinese": "我在一家体育俱乐部工作。您想报名参加体育活动，向我咨询以便做出选择（可用的运动、时间、费用等）。"
+  },
+  {
+    "number": "04P1S4",
+    "french": "Je suis employé(e) dans une agence de voyages. Vous voulez planifier vos vacances et vous me demandez des informations (coût, destinations, activités, etc.).",
+    "chinese": "我在旅行社工作。您想规划假期，向我询问信息（费用、目的地、活动等）。"
+  },
+  {
+    "number": "04P1S5",
+    "french": "Je suis employé(e) à la ludothèque de votre ville. Vous souhaitez adhérer et vous me posez des questions (horaires, prix, jeux disponibles, etc.).",
+    "chinese": "我在你们城市的游戏图书馆工作。您想加入，向我提问（时间、价格、可用的游戏等）。"
+  },
+  {
+    "number": "04P2S1",
+    "french": "Je suis un(e) ami(e). Mon anniversaire arrive bientôt, vous souhaitez organiser une fête et vous m'interrogez sur les détails (endroit, heures, invités, ambiance, etc.).",
+    "chinese": "我是一位朋友。我的生日快到了，您想组织聚会，向我询问细节（地点、时间、客人、氛围等）。"
+  },
+  {
+    "number": "04P2S2",
+    "french": "Je suis un(e) ami(e). Je désire continuer mes études au Canada. Vous me demandez des informations pour en savoir plus sur mon projet (ville, spécialité, buts, etc.).",
+    "chinese": "我是一位朋友。我想继续在加拿大学习，您向我询问了解更多关于我的计划（城市、专业、目标等）。"
+  },
+  {
+    "number": "04P2S3",
+    "french": "Je suis un(e) ami(e). J'ai des objets lourds à transporter et aucun véhicule pour le faire. Vous me demandez des précisions pour m'aider à organiser cela (nature d'objets, distance, date, etc.).",
+    "chinese": "我是一位朋友。我有重物要运输但没有交通工具，您向我询问帮助组织这件事的细节（物品性质、距离、日期等）。"
+  },
+  {
+    "number": "04P2S4",
+    "french": "Je suis un(e) voisin(e). Je peux vous recommander quelqu'un qui s'occupe des enfants à domicile. Vous souhaitez en savoir plus et me demandez des renseignements sur cette personne (prix, disponibilité, compétences, etc.).",
+    "chinese": "我是一位邻居。我可以推荐一个在家照顾孩子的人，您想知道更多，向我询问关于这个人的信息（价格、可用性、能力等）。"
+  },
+  {
+    "number": "04P2S5",
+    "french": "Je suis employé(e) à l'office de tourisme canadien. Vous voulez passer un week-end relaxant et vous me demandez des recommandations (sorties, endroits à découvrir, déplacements, etc.).",
+    "chinese": "我在加拿大旅游办公室工作。您想度过一个轻松的周末，向我询问推荐（出行、发现的地方、交通等）。"
+  },
+  {
+    "number": "04P3S1",
+    "french": "Je suis agent immobilier et vous souhaitez acheter un appartement et une offre vous intéresse. Vous me demandez alors des précisions sur le bien (superficie, coût, quartier, services à proximité, etc.).",
+    "chinese": "我是房地产经纪人，您想买房并对一个房源感兴趣。您向我询问关于房产的详细信息（面积、成本、社区、附近服务等）。"
+  },
+  {
+    "number": "04P3S2",
+    "french": "Je suis parent d'un enfant de l'école. Vous cherchez une activité pour vos enfants après les cours. Vous me demandez des précisions sur les options disponibles près de l'école (type d'activité, prix, horaires, encadrement, etc.).",
+    "chinese": "我是学校孩子的家长。您想为孩子找课后活动，向我询问学校附近可用选项的详细信息（活动类型、价格、时间、监管等）。"
+  },
+  {
+    "number": "04P3S3",
+    "french": "Je suis un(e) ami(e) engagé(e) dans une association qui offre des repas aux personnes sans abri. Vous souhaitez vous engager à votre tour et vous me demandez des informations sur l'association (règles, missions, horaires, etc.).",
+    "chinese": "我是一位参与向无家可者提供膳食的协会的朋友。您也想参与，向我询问关于协会的信息（规则、任务、时间等）。"
+  },
+  {
+    "number": "04P3S4",
+    "french": "Je suis un(e) ancien(ne) collègue et j'ai récemment commencé un nouvel emploi. Vous envisagez de changer de travail et vous me demandez des informations sur ma société (tâches, environnement, avantages, etc.).",
+    "chinese": "我是一位前同事，最近开始了新工作。您考虑换工作，向我询问关于我公司的信息（任务、环境、福利等）。"
+  },
+  {
+    "number": "04P3S5",
+    "french": "Nous partageons le même immeuble. Je vous propose de garder mon enfant pendant le week-end. Vous êtes d'accord et vous m'interrogez sur les détails pratiques (temps de garde, repas, sorties, etc.).",
+    "chinese": "我们住同一栋楼。我提议您周末帮我照顾孩子。您同意了，向我询问实际细节（照顾时间、餐食、外出等）。"
+  },
+  {
+    "number": "04P5S1",
+    "french": "Je suis votre collègue de travail. J'aimerais trouver un partenaire pour faire du sport. Vous êtes curieux(se) et vous me demandez des précisions sur ce sport (genre d'activité, heures, niveau, etc.).",
+    "chinese": "我是您的同事。我想找一个运动伙伴。您好奇，向我询问关于这项运动的详细信息（活动类型、时间、水平等）。"
+  },
+  {
+    "number": "04P5S2",
+    "french": "Je suis un(e) voisin(e) et nos enfants sont copains. Je vous suggère que votre enfant nous accompagne pendant nos vacances. Vous me demandez des renseignements avant de dire oui (dates, destination, activités, etc.).",
+    "chinese": "我是一位邻居，我们的孩子是朋友。我建议您的孩子在我们度假时陪同您。在同意之前，您向我询问信息（日期、目的地、活动等）。"
+  },
+  {
+    "number": "04P5S3",
+    "french": "Je suis un(e) voisin(e) et je fais du bénévolat dans une association qui protège l'environnement. Vous êtes intéressé(e) à y participer et vous me demandez des précisions (activities, heures, membres, etc.).",
+    "chinese": "我是一位邻居，在保护环境的协会做志愿者。您有兴趣参与，向我询问详细信息（活动、时间、成员等）。"
+  },
+  {
+    "number": "04P5S4",
+    "french": "Je suis employé(e) dans une agência de voyages spécialisée dans les excursions d'une journée. Vous souhaitez en savoir plus et vous me demandez des précisions (prix, programme, destinations, etc.).",
+    "chinese": "我在一家专门组织一日游的旅行社工作。您想知道更多，向我询问详细信息（价格、行程、目的地等）。"
+  },
+  {
+    "number": "04P5S5",
+    "french": "Je suis employé(e) à la réception d'un musée. Vous voulez organiser une visite en famille et vous me demandez des précisions (horaires, expositions, tarifs, etc.).",
+    "chinese": "我在博物馆接待处工作。您想组织家庭参观，向我询问详细信息（时间、展览、价格等）。"
+  },
+  {
+    "number": "04P6S1",
+    "french": "Je suis un(e) voisin(e). Vous venez de vous installer dans l'immeuble et nous nous rencontrons dans l'ascenseur. Vous me demandez des informations (voisins, ambiance, etc).",
+    "chinese": "我是一位邻居。您刚搬进大楼，我们在电梯里相遇。您向我询问信息（邻居、氛围等）。"
+  },
+  {
+    "number": "04P6S2",
+    "french": "Je suis un(e) voisin(e). Je dois sortir demain soir et vous acceptez de vous occuper de mon enfant. Vous me posez des questions pour connaître ses goûts et ses habitudes.",
+    "chinese": "我是一位邻居。我明晚要外出，您同意帮我照顾孩子。您向我提问以了解他的喜好和习惯。"
+  },
+  {
+    "number": "04P6S3",
+    "french": "Je suis un(e) voisin(e). Vous venez d'arriver à Montréal et vous cherchez des endroits pour faire vos achats. Vous me posez des questions sur les possibilités (commerces, produits, prix).",
+    "chinese": "我是一位邻居。您刚到蒙特利尔，正在寻找购物的地方。您向我提问关于可能性（商店、产品、价格）。"
+  },
+  {
+    "number": "04P6S4",
+    "french": "Je travaille dans une agência de voyages qui propose des séjours pour apprendre des langues. Vous souhaitez en savoir plus et vous me posez des questions pour vous renseigner (lieux, tarifs, organisateurs).",
+    "chinese": "我在一家提供语言学习住宿的旅行社工作。您想知道更多，向我提问以便了解（地点、价格、组织者）。"
+  },
+  {
+    "number": "04P6S5",
+    "french": "Je travaille à la réception de la maison des associations. Vous voulez vous inscrire et vous me posez des questions sur les activités disponibles (cours, horaires, prix, etc.).",
+    "chinese": "我在协会之家接待处工作。您想报名，向我提问关于可用活动（课程、时间、价格等）。"
+  },
+  {
+    "number": "04P7S1",
+    "french": "Je suis un(e) ami(e) et je participe régulièrement à des voyages organisés. Vous voulez essayer ce type de vacances. Vous me demandez des conseils pour préparer votre voyage (destination, budget, activités, etc.).",
+    "chinese": "我是一位朋友，定期参加团队游。您想尝试这种度假方式，向我咨询准备旅行的建议（目的地、预算、活动等）。"
+  },
+  {
+    "number": "04P7S2",
+    "french": "Je suis un(e) ami(e). J'apprends des cours de dessin dans une école. Vous souhaitez en savoir plus et vous me posez des questions pour obtenir des informations (prix, l'école, enseignants, horaires, etc.).",
+    "chinese": "我是一位朋友。我在一所学校学习绘画课程。您想知道更多，向我提问获取信息（价格、学校、教师、时间等）。"
+  },
+  {
+    "number": "04P7S3",
+    "french": "Je suis un(e) ami(e) et vous venez d'arriver dans ma ville. Vous voulez profiter de votre week-end et vous me posez des questions pour découvrir les endroits (quartiers vivants, activités à faire, lieux à visiter, etc.).",
+    "chinese": "我是一位朋友，您刚到我的城市。您想充分利用周末，向我提问发现好地方（热闹的社区、可做的活动、参观的地方等）。"
+  },
+  {
+    "number": "04P7S4",
+    "french": "Je suis un(e) ami(e). Vous avez envie de passer un week-end dans une ville que je connais bien. Afin de préparer votre séjour, vous me demandez des informations sur cette ville (lieux à visiter, climat, activités, hébergement, etc.).",
+    "chinese": "我是一位朋友。您想在一个我熟悉的城市度过周末。为了准备您的住宿，您向我询问关于这个城市的信息（要参观的地方、气候、活动、住宿等）。"
+  },
+  {
+    "number": "04P7S5",
+    "french": "Je suis employé(e) à l'accueil d'une bibliothèque. Vous voulez devenir membre et vous me posez des questions pour comprendre son fonctionnement (inscription, conditions de prêt, horaires, etc.).",
+    "chinese": "我在图书馆接待处工作。您想成为会员，向我提问了解其运作方式（注册、借阅条件、时间等）。"
+  },
+  {
+    "number": "04P8S1",
+    "french": "Pour vos cours de français, vous effectuez une enquête concernant les activités d'un jeune étudiant originaire d'un pays francophone. Je joue le rôle de cet étudiant et vous celui de l'enquêteur. Vous me posez différentes questions.",
+    "chinese": "为了您的法语课程，您正在调查一位来自法语国家的年轻学生活动。我扮演这个学生的角色，您是调查员。您向我提各种问题。"
+  },
+  {
+    "number": "04P8S2",
+    "french": "Je suis employé dans une librairie qui propose un jeu destiné au public. Vous me demandez des informations (inscription, contenu, utilité, etc.) pour savoir si vous souhaitez participer.",
+    "chinese": "我在一家书店工作，这里提供一个面向公众的游戏。您向我询问信息（注册、内容、用途等），以便决定是否想参加。"
+  },
+  {
+    "number": "04P8S3",
+    "french": "Je suis un(e) ami(e) canadien(ne) et je participe à une activité artistique (danse, musique, théâtre, etc.). Vous êtes intéressé(e) et aimeriez la pratiquer aussi. Vous me demandez des renseignements (lieu, intérêt, horaires, etc.).",
+    "chinese": "我是一位加拿大朋友，参加艺术活动（舞蹈、音乐、戏剧等）。您感兴趣也想参与，向我询问信息（地点、兴趣、时间等）。"
+  },
+  {
+    "number": "04P8S4",
+    "french": "Je suis un(e) ami(e) francophone. Vous envisagez de venir vivre dans ma ville et souhaitez des informations pour trouver un logement (procédures, lieux, coût, etc.).",
+    "chinese": "我是一位法语区朋友。您考虑来我的城市生活，希望找到租房的信息（程序、地点、成本等）。"
+  },
+  {
+    "number": "04P8S5",
+    "french": "Je suis un(e) ami(e) francophone. Vous voulez choisir un endroit pour voyager et souhaitez connaître les pays que j'ai visités. Vous me posez des questions pour en savoir plus (activities, météo, prix, etc.).",
+    "chinese": "我是一位法语区朋友。您想选择一个旅行的地方，想了解我去过的国家。您向我提问了解更多（活动、天气、价格等）。"
+  },
+  {
+    "number": "04P9S1",
+    "french": "Je suis un(e) ami(e). Je déménage le week-end prochain. Vous allez m'aider et vous me demandez des informations pour organiser la journée (heure, lieu, transport, etc.).",
+    "chinese": "我是一位朋友。我下周搬家。您要帮助我，向我询问组织这一天的信息（时间、地点、交通等）。"
+  },
+  {
+    "number": "04P9S2",
+    "french": "Je suis un(e) ami(e). J'utilise régulièrement une plateforme en ligne qui organise des sorties en groupe. Vous êtes intéressé(e) et vous me posez des questions pour en savoir plus (inscription, participants, activités, etc.).",
+    "chinese": "我是一位朋友。我经常使用一个组织团体出游的在线平台。您感兴趣，向我提问了解更多（注册、参与者、活动等）。"
+  },
+  {
+    "number": "04P9S3",
+    "french": "Je suis un(e) ami(e). Vous souhaitez offrir un cadeau à mon enfant pour son anniversaire. Vous me posez des questions pour choisir le bon cadeau (jeux, habitudes, préférences, etc.).",
+    "chinese": "我是一位朋友。您想送给我孩子一份生日礼物。您向我提问以便选择合适的礼物（游戏、习惯、偏好等）。"
+  },
+  {
+    "number": "04P9S4",
+    "french": "Je suis employé(e) dans un restaurant. Vous voulez préparer un dîner avec vos collègues. Vous me posez des questions sur lieu (menu, prix, ambiance, etc.).",
+    "chinese": "我在一家餐厅工作。您想和同事一起准备晚餐，向我提问关于地点的问题（菜单、价格、氛围等）。"
+  },
+  {
+    "number": "04P9S5",
+    "french": "Je suis employé(e) dans une agencia immobilière au Canada. Vous cherchez un appartement. Vous me posez des questions pour vous renseigner (prix, conditions, procédures, etc.).",
+    "chinese": "我在加拿大一家房地产公司工作。您在找公寓，向我提问以便了解信息（价格、条件、程序等）。"
+  },
+  {
+    "number": "04P10S1",
+    "french": "Je suis membre d'une association pour la défense des animaux. Je vous invite à y participer. Vous me posez des questions pour obtenir plus d'informations (activities, actions, public visé, etc.).",
+    "chinese": "我是一个动物保护协会的成员。我邀请您参加。您向我提问获取更多信息（活动、行动、目标人群等）。"
+  },
+  {
+    "number": "04P10S2",
+    "french": "Je suis un(e) collègue. Je viens de regarder un film au cinéma. Vous me demandez des informations pour savoir si ce film peut vous plaît (histoire, acteurs, horaires, etc.).",
+    "chinese": "我是一位同事。我刚在电影院看了一部电影。您向我询问信息以便知道这部电影是否适合您（剧情、演员、时间等）。"
+  },
+  {
+    "number": "04P10S3",
+    "french": "Je suis un(e) nouveau collègue. J'ai habité au Québec et je travaille actuellement ici. Vous me posez des questions sur mon expérience professionnelle (études, premiers emplois, expérience à l'étranger, difficultés, etc.).",
+    "chinese": "我是一位新同事。我曾在魁北克生活，现在在这里工作。您向我提问关于我的职业经验（学习、第一份工作国外经验、困难等）。"
+  },
+  {
+    "number": "04P10S4",
+    "french": "Je suis employé(e) dans une agencia immobilière. Vous venez de vous installer au Québec et vous cherchez un appartement. Vous me posez des questions pour vous aider à trouver un logement (procédures, quartier, logement, etc.).",
+    "chinese": "我在房地产公司工作。您刚在魁北克安家，正在找公寓。您向我提问帮助您找到住处（程序、社区、住房等）。"
+  },
+  {
+    "number": "04P10S5",
+    "french": "Je suis employé(e) à la bibliothèque. Vous voulez devenir membre. Vous me posez des questions sur le fonctionnement (inscription, horaires, activités, etc.).",
+    "chinese": "我在图书馆工作。您想成为会员，向我提问关于运作方式（注册、时间、活动等）。"
+  },
+  {
+    "number": "05P1S1",
+    "french": "Je suis employé(e) dans une agence de location de vélos. Vous voulez en louer un. Vous me posez des questions pour trouver le modèle de vélo qui conviendra le mieux à vos besoins. (modèles, tarifs, fonctionnement, etc.).",
+    "chinese": "我在自行车租赁机构工作。你想要租一辆自行车。你向我提问，以便找到最适合你需求的自行车型号（型号、价格、功能等）。"
+  },
+  {
+    "number": "05P1S2",
+    "french": "Je suis un(e) ami(e) canadien(ne). Vous venez d'arriver dans ma ville, vous logez chez moi. Vous avez l'intention de vous balader en ville et vous sollicitez mes conseils pour utiliser les transports en commun (type, destination, horaire, tarifs, etc.).",
+    "chinese": "我是一位加拿大朋友。你刚到我的城市，住在我家。你想在城里散步，向我请教如何使用公共交通（线路、目的地、时刻表、票价等）。"
+  },
+  {
+    "number": "05P1S3",
+    "french": "Je suis un(e) ami(e) francophone. Il vous est demandé d'écrire un article sur une ville pour un magazine culturel. Vous cherchez des idées. Vous m'interrogez sur les villes que j'aime (activities, architecture, transports, etc.).",
+    "chinese": "我是一位法语区朋友。你需要为一本文化杂志写一篇关于城市的文章。你在寻找灵感，问我喜欢的城市（活动、建筑、交通等）。"
+  },
+  {
+    "number": "05P1S4",
+    "french": "Je suis un(e) ami(e). J'organise un festival de musique dans votre ville. Vous souhaitez y participer. Vous me questionnez afin d'obtenir des informations sur l'événement. (dates, horaires, concerts, prix, etc.).",
+    "chinese": "我是一位朋友。我要在你的城市组织一个音乐节。你想要参加，向我询问关于活动的信息（日期、时间、音乐会、价格等）。"
+  },
+  {
+    "number": "05P1S5",
+    "french": "Je suis votre professeur(e) de français. Vous allez passer le prochain Nouvel an au Canada. Vous vous demandez comment les Canadiens célèbrent cette fête. Vous me posez des questions pour vous faire une idée (lieux, activités, etc.).",
+    "chinese": "我是你的法语老师。你要去加拿大过下一个新年。你想知道加拿大人如何庆祝这个节日，向我提问以便了解（地点、活动等）。"
+  },
+  {
+    "number": "05P2S1",
+    "french": "Je suis votre collègue et j'ai passé quelques jours dans une région du Canada. Vous me posez des questions sur mon séjour (endroits visités, logement, activités, etc.).",
+    "chinese": "我是你的同事，我在加拿大的某个地区度过了几天。你向我提问关于我的住宿情况（参观的地方、住宿、活动等）。"
+  },
+  {
+    "number": "05P2S2",
+    "french": "Je suis votre collègue. Vous venez de vous installer au Canada et vous me posez des questions sur le système de santé (médecins, hôpitaux, congés maladie, médicaments, etc.).",
+    "chinese": "我是你的同事。你刚在加拿大定居，向我提问关于医疗系统的问题（医生、医院、病假、药品等）。"
+  },
+  {
+    "number": "05P2S3",
+    "french": "Je travaille dans un office de tourisme. Vous souhaitez visiter un parc à thème (aquarium, zoo, réserve naturelle). Vous me posez des questions pour vous informer (horaires, prix, restauration, etc.).",
+    "chinese": "我在旅游办公室工作。你想去主题公园（水族馆、动物园、自然保护区）。你向我提问以便了解信息（时间、价格、餐饮等）。"
+  },
+  {
+    "number": "05P2S4",
+    "french": "Je travaille dans une agence touristique au Canada. Vous envisagez de faire une croisière et vous me posez des questions (tarifs, durée, activités proposées, etc.).",
+    "chinese": "我在加拿大一家旅行社工作。你正在考虑乘船游览，向我提问（价格、时长、提供的活动等）。"
+  },
+  {
+    "number": "05P2S5",
+    "french": "Vous要及时租公寓。我是之前的租客，问我关于大楼、邻居、门卫和社区的问题。",
+    "chinese": "你来看一套待租的公寓。我之前的租客。你向我提问关于大楼、邻居、门卫和社区的问题。"
+  },
+  {
+    "number": "05P3S1",
+    "french": "Vous êtes en vacances au Canada et souhaitez aller au cinéma. Votre ami(e), qui y travaille, peut vous informer sur les films, les horaires et les tarifs. Vous lui posez des questions pour choisir une séance.",
+    "chinese": "你在加拿大度假，想去看电影。你在那里工作的朋友可以告诉你电影、时间表和价格。你向他提问以便选择场次。"
+  },
+  {
+    "number": "05P3S2",
+    "french": "Votre ami(e) revient d'un séjour au bord de la mer. Vous voulez organiser des vacances similaires et vous lui posez des questions sur la destination, les activités et le budget à prévoir.",
+    "chinese": "你的朋友刚海边度假回来。你想组织类似的假期，向他提问关于目的地、活动和预算的问题。"
+  },
+  {
+    "number": "05P3S3",
+    "french": "Vous devez écrire un article sur un livre pour la revue de votre association littéraire. Pour trouver des idées, vous discutez avec un(e) ami(e) francophone de ses lectures récentes.",
+    "chinese": "你需要为协会的文学杂志写一篇关于一本书的文章。为了寻找灵感，你与一位法语区朋友讨论他最近的阅读。"
+  },
+  {
+    "number": "05P3S4",
+    "french": "Votre ami(e) a participé à un jeu télévisé. Comme vous pensez y participer aussi, vous lui posez des questions sur l'inscription, le déroulement et l'intérêt de cette expérience.",
+    "chinese": "你的朋友参加了电视游戏秀。因为你也想参加，向他提问关于报名、过程和这次体验的问题。"
+  },
+  {
+    "number": "05P3S5",
+    "french": "Vous découvrez une nouvelle ville et souhaitez comprendre les transports en commun. Vous demandez à un(e) employé(e) des renseignements sur les moyens de transport, les horaires et les tarifs.",
+    "chinese": "你发现了一座新城市，想了解公共交通。你向一位员工询问关于交通方式、时刻表和票价的信息。"
+  },
+  {
+    "number": "05P4S1",
+    "french": "Je suis votre ami(e). Je souhaite organiser une sortie en famille dimanche prochain. Vous voulez m'aider et vous me posez des questions pour préparer cette sortie (lieu, activités, budget, transports, etc.).",
+    "chinese": "我是你的朋友。我想下周天组织一次家庭出游。你想帮我，向我提问以便准备这次出行（地点、活动、预算、交通等）。"
+  },
+  {
+    "number": "05P4S2",
+    "french": "Je suis votre ami(e) et je vis au Canada. Vous allez bientôt vous y installer. Vous me posez des questions sur les transports (types de moyens, prix, fréquence, rapidité, etc.).",
+    "chinese": "我是你的朋友，住在加拿大。你很快就要去那里定居，向我提问关于公共交通的问题（交通方式、价格、频率、速度等）。"
+  },
+  {
+    "number": "05P4S3",
+    "french": "Je suis votre voisin(e). J'ai affiché une annonce dans l'immeuble pour vendre un meuble. Vous êtes intéressé(e) et vous me posez des questions pour obtenir des informations (état, prix, livraison, date, etc.).",
+    "chinese": "我是你的邻居。我在楼里贴了出售家具的广告。你感兴趣，向我提问以便获取信息（状态、价格、交付、日期等）。"
+  },
+  {
+    "number": "05P4S4",
+    "french": "Vous venez d'arriver au Canada. Je suis un(e) ami(e) et je vous héberge temporairement. Vous me demandez des conseils pour chercher et louer un appartement (loyer, quartiers, démarches, etc.).",
+    "chinese": "你刚到加拿大。我是一位朋友，暂时收留你。你向我请教如何找公寓和租房（月租、社区、程序等）。"
+  },
+  {
+    "number": "05P4S5",
+    "french": "Vous séjournez à l'hôtel pour quelques jours. Je travaille à l'accueil. Vous me posez des questions pour organiser votre séjour (petit-déjeuner, Internet, transports, activités, etc.).",
+    "chinese": "你在酒店住几天。我在前台工作。你向我提问以便安排你的住宿（早餐、网络、交通、活动等）。"
+  },
+  {
+    "number": "05P5S1",
+    "french": "Je suis un(e) ami(e). Vous recherchez un emploi et vous avez un entretien professionnel la semaine prochaine. Vous me demandez des conseils pour bien vous préparer (attitude, tenue, préparation, etc.).",
+    "chinese": "我是一位朋友。你正在找工作，下周有专业面试。你向我请教如何充分准备（态度、着装、准备等）。"
+  },
+  {
+    "number": "05P5S2",
+    "french": "Je suis votre voisin(e). Je pars en vacances et je vous propose de garder mon animal de compagnie. Vous me posez des questions pour savoir si vous pouvez accepter (dates, habitudes, consignes, etc.).",
+    "chinese": "我是你的邻居。我要去度假，提出帮你照顾我的宠物。你向我提问以便知道你是否可以接受（日期、习惯、注意事项等）。"
+  },
+  {
+    "number": "05P5S3",
+    "french": "Je travaille dans un office de tourisme. Vous souhaitez partir en week-end sans trop dépenser. Vous me demandez des conseils (destinations, activités, transports, etc.).",
+    "chinese": "我在旅游办公室工作。你想省钱度周末，向我请教（目的地、活动、交通等）。"
+  },
+  {
+    "number": "05P5S4",
+    "french": "Je travaille à l'accueil d'un club sportif de votre ville. Vous souhaitez pratiquer un sport. Vous me posez des questions pour faire votre choix (activities, horaires, tarifs, etc.).",
+    "chinese": "我在你们城市的体育俱乐部前台工作。你想做运动，向我提问以便做出选择（活动、时间、价格等）。"
+  },
+  {
+    "number": "05P5S5",
+    "french": "Nous sommes amis. Vous souhaitez vous installer au Canada. J'habite en colocation à Toronto et je vous propose de partager mon logement. Vous me posez des questions pour décider si cette colocation vous convient (logement, quartier, mode de vie, etc.).",
+    "chinese": "我们是朋友。你想定居加拿大。我在多伦多合租，提出让你共享我的住房。你向我提问以便决定这个合租是否适合你（住房、社区、生活方式等）。"
+  },
+  {
+    "number": "05P6S1",
+    "french": "Je suis votre ami(e) français(e). Vous souhaitez venir en France cet été mais vous hésitez entre plusieurs villes. Vous me posez des questions pour comparer ces villes (climat, activités, transports, etc.) et faire votre choix.",
+    "chinese": "我是一位法国朋友。你今年夏天想来法国，但你在几个城市之间犹豫不决。你向我提问以便比较这些城市（气候、活动、交通等）并做出选择。"
+  },
+  {
+    "number": "05P6S2",
+    "french": "Je suis votre ami(e). Je cherche à louer un appartement. Vous voulez m'aider dans ma recherche et vous me posez des questions (quartier, budget, surface, etc.).",
+    "chinese": "我是你的朋友。我想租一套公寓。你想帮我找，向我提问（社区、预算、面积等）。"
+  },
+  {
+    "number": "05P6S3",
+    "french": "Je suis votre collègue. J'ai suivi des cours du soir à l'université pendant un an. Vous êtes intéressé(e) et vous me posez des questions sur ces cours (enseignants, horaires, coûts, etc.).",
+    "chinese": "我是你的同事。我在大学上了一夜校。你感兴趣，向我提问关于这些课程的问题（老师、时间、费用等）。"
+  },
+  {
+    "number": "05P6S4",
+    "french": "Je travaille dans une agence de voyages. Vous envisagez des vacances au Canada. Vous me posez des questions pour obtenir des informations (destinations, prix, services inclus, etc.).",
+    "chinese": "我在旅行社工作。你考虑去加拿大度假，向我提问以便获取信息（目的地、价格、包含的服务等）。"
+  },
+  {
+    "number": "05P6S5",
+    "french": "Je travaille à l'accueil d'un centre culturel et sportif à Ottawa. Vous venez d'arriver dans le quartier et vous souhaitez vous inscrire à des activités. Vous me posez des questions pour vous renseignements (activities, horaires, tarifs, etc.).",
+    "chinese": "我在渥太华的文化体育中心前台工作。你刚到社区，想报名参加活动，向我提问以便了解信息（活动、时间、价格等）。"
+  },
+  {
+    "number": "05P7S1",
+    "french": "Je suis votre ami(e). Je pars vivre à l'étranger. Je ne peux pas emmener toutes mes affaires. J'ai décidé d'en vendre une partie. Vous êtes intéressé(e) et vous me posez des questions sur ce que je propose (furniture, objets, prix, etc.).",
+    "chinese": "我是你的朋友。我要去国外生活。我不能带所有东西。我决定卖掉一部分。你感兴趣，向我提问关于我提供的东西（家具、物品、价格等）。"
+  },
+  {
+    "number": "05P7S2",
+    "french": "Je suis votre ami(e). Vous allez accueillir des amis étrangers qui ne connaissent pas votre ville. Vous me demandez des conseils pour préparer leur séjour (restaurants, activités, visites, etc.).",
+    "chinese": "我是你的朋友。你要接待不认识你城市的外籍朋友，向我请教如何准备他们的住宿（餐厅、活动、观光等）。"
+  },
+  {
+    "number": "05P7S3",
+    "french": "Je suis votre collègue. J'ai assisté à un mariage le week-end dernier. Vous me posez des questions pour savoir comment la célébration s'est passée (menu, lieu, animations, etc.).",
+    "chinese": "我是你的同事。我上周末参加了婚礼。你向我提问以便了解庆祝活动如何进行（菜单、地点、娱乐等）。"
+  },
+  {
+    "number": "05P7S4",
+    "french": "Je suis votre collègue. J'ai fait un circuit touristique pour découvrir le Canada. Vous souhaitez faire la même chose l'été prochain. Vous me posez des questions sur ce voyage (prix, étapes, durée, etc.).",
+    "chinese": "我是你的同事。我做了一个旅游线路来发现加拿大。你明年夏天也想做同样的事情，向我提问关于这次旅行的问题（价格、行程、时长等）。"
+  },
+  {
+    "number": "05P7S5",
+    "french": "J'habite dans votre quartier. Je pars en vacances pour une semaine et je cherche quelqu'un pour garder mon chien. Vous êtes intéressé(e) et vous me demandez plus de détails (dates, activités, rémunération, etc.).",
+    "chinese": "我住在你们社区。我要去度假一周，找人照顾我的狗。你感兴趣，向我询问更多细节（日期、活动、报酬等）。"
+  },
+  {
+    "number": "05P8S1",
+    "french": "Je suis le responsable d'un restaurant et je cherche un(e) employé(e). Vous êtes intéressé(e) et vous me posez des questions pour obtenir des précisions (poste proposé, horaires, salaire, etc.).",
+    "chinese": "我是餐厅负责人，我在招聘一名员工。你感兴趣，向我提问以便获取详细信息（提供的职位、时间、工资等）。"
+  },
+  {
+    "number": "05P8S2",
+    "french": "Je suis votre ami(e) et je suis inscrit(e) à des cours de pâtisserie depuis quelque temps. Vous êtes curieux(se) et vous me posez des questions sur ces cours (prix, lieu, recettes apprises, etc.).",
+    "chinese": "我是你的朋友，我一段时间以来一直在上烘焙课。你好奇，向我提问关于这些课程的问题（价格、地点、学到的食谱等）。"
+  },
+  {
+    "number": "05P8S3",
+    "french": "Je travaille dans une agence de voyages. Vous voulez organiser des vacances et vous me posez des questions pour choisir un séjour (destination, hébergement, prix, etc.).",
+    "chinese": "我在旅行社工作。你想组织假期，向我提问以便选择行程（目的地、住宿、价格等）。"
+  },
+  {
+    "number": "05P8S4",
+    "french": "Je travaille à l'accueil d'un centre de loisirs. Vous souhaitez inscrire votre enfant à une activité et vous me posez des questions pour obtenir des renseignements (horaires, tarifs, activités proposées, etc.).",
+    "chinese": "我在社区活动中心前台工作。你想给孩子报名参加活动，向我提问以便获取信息（时间、价格、提供的活动等）。"
+  },
+  {
+    "number": "05P8S5",
+    "french": "Je suis votre voisin(e) et j'ai recours à une personne pour m'aider à la maison (ménage, jardinage, bricolage, etc.). Vous êtes intéressé(e) et vous me posez des questions pour en savoir plus (tâches, prix, horaires, etc.).",
+    "chinese": "我是你的邻居，我找人帮忙做家务（清洁、园艺、DIY等）。你感兴趣，向我提问以便了解更多（任务、价格、时间等）。"
+  },
+  {
+    "number": "05P9S1",
+    "french": "Je suis votre ami(e). Je vis au Canada depuis plusieurs années et vous allez venir me rendre visite au mois de décembre. Vous me posez des questions pour préparer votre voyage et vos bagages (climat, températures, vêtements, activités possibles, etc.).",
+    "chinese": "我是你的朋友。我在加拿大住了几年，你12月要来看我。你向我提问以便准备你的旅行和行李（气候、温度、服装、可进行的活动等）。"
+  },
+  {
+    "number": "05P9S2",
+    "french": "Je suis votre collègue. Je vous propose de devenir mon/ma colocataire. Vous me posez des questions sur le logement, les règles de vie et mes habitudes pour décider si vous acceptez.",
+    "chinese": "我是你的同事。我提议你成为我的室友。你向我提问关于住房、生活规则和我的习惯，以便决定是否接受。"
+  },
+  {
+    "number": "05P9S3",
+    "french": "Je suis votre ami(e). Vous voulez aller au cinéma et vous me posez des questions sur les films que j'ai vus récemment (type de film, durée, acteurs, avis, etc.).",
+    "chinese": "我是你的朋友。你想去电影院，向我提问关于我最近看过的电影（电影类型、时长、演员、评价等）。"
+  },
+  {
+    "number": "05P9S4",
+    "french": "Je suis votre voisin(e). Je vais nager toutes les semaines. Vous êtes intéressé(e) et vous me posez des questions sur la piscine où je vais (horaires, tarifs, équipements, etc.).",
+    "chinese": "我是你的邻居。我每周都去游泳。你感兴趣，向我提问关于我去的那家游泳池（时间、价格、设备等）。"
+  },
+  {
+    "number": "05P9S5",
+    "french": "Je travaille dans une agence de voyage. Vous allez partir au Canada en avion et vous me posez des questions sur les conditions de voyage (enregistrement, bagages, embarquement, services à bord, etc.).",
+    "chinese": "我在旅行社工作。你要坐飞机去加拿大，向我提问关于旅行条件的问题（值机、行李、登机、机上服务等）。"
+  }
+]

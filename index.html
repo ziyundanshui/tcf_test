@@ -21,7 +21,7 @@
                 <p>描述并与面试官互动</p>
                 <div class="card-info">
                     <span>准备: 2分钟</span>
-                    <span>答题: 2.5分钟</span>
+                    <span>答题: 3.5分钟</span>
                 </div>
             </div>
             <div class="menu-card" onclick="showTask3Menu()">
@@ -50,10 +50,10 @@
             </div>
         </div>
 
-        <!-- Tâche 2 分类选择 -->
+        <!-- Tâche 2/3 分类选择（共用） -->
         <div id="task2-categories" class="section hidden">
             <button class="back-btn" onclick="goBack()">← 返回</button>
-            <h2>Tâche 2 - 选择分类</h2>
+            <h2 id="categories-section-title">Tâche 2 - 选择分类</h2>
             <div class="category-grid" id="category-grid">
                 <!-- 动态加载分类 -->
             </div>
@@ -243,6 +243,7 @@
             </div>
             <button class="btn-primary" onclick="goToMainMenu()">再做一次</button>
             <button class="btn-success" onclick="downloadAnswer()">📥 保存到本地</button>
+            <button id="copy-answer-btn" class="btn-info" onclick="copyAnswer()">📋 复制内容</button>
         </div>
 
         <!-- 自定义题目分类选择弹窗 -->

@@ -109,19 +109,18 @@ function showSection(id) {
 function goBack() {
     if (currentTask === 't2') {
         if (currentTopic) {
-            showSection('task2-topics');
+            showSection('task2-custom-input');
             currentTopic = null;
-        } else if (currentCategory) {
-            showSection('task2-categories');
-            currentCategory = null;
-        } else if (!document.getElementById('task2-categories').classList.contains('hidden')) {
-            goToMainMenu();
         } else {
-            showCategories();
-            showSection('task2-categories');
+            goToMainMenu();
         }
     } else if (currentTask === 't3') {
-        showTask3Categories();
+        if (currentTopic) {
+            showSection('task3-custom-input');
+            currentTopic = null;
+        } else {
+            goToMainMenu();
+        }
     } else if (currentTask === 'writing1') {
         if (currentTopic) {
             showWriting1Menu();
@@ -156,6 +155,7 @@ function goToMainMenu() {
 // ==================== Tâche 2 功能 ====================
 function showTask2Menu() {
     currentTask = 't2';
+    document.getElementById('categories-section-title').textContent = 'Tâche 2 - 选择分类';
     showCategories();
     showSection('task2-categories');
 }
@@ -195,76 +195,13 @@ function startTask2CustomExam() {
 }
 
 function showCategories() {
-    const categories = [
-        { id: 'S1', name: '住房 (Logement)', topics: [] },
-        { id: 'S2_1', name: '工作 (Travail)', topics: [] },
-        { id: 'S2_2', name: '学习 (Études)', topics: [] },
-        { id: 'S3_1', name: '旅行 (Voyages)', topics: [] },
-        { id: 'S3_2', name: '交通 (Transports)', topics: [] },
-        { id: 'S4_1', name: '娱乐 (Loisirs)', topics: [] },
-        { id: 'S4_2', name: '文化 (Culture)', topics: [] },
-        { id: 'S5_1', name: '聚会 (Vie sociale)', topics: [] },
-        { id: 'S5_2', name: '社交 (Invitations)', topics: [] },
-        { id: 'S6_1', name: '帮忙 (Aide)', topics: [] },
-        { id: 'S6_2', name: '托管服务 (Services)', topics: [] },
-        { id: 'S7_1', name: '志愿 (Bénévolat)', topics: [] },
-        { id: 'S7_2', name: '加拿大社会 (Société)', topics: [] },
-        { id: 'S8', name: '二手交易 (Achat/Vente)', topics: [] }
-    ];
-
-    // 根据关键词分类题目
-    tache2Data.forEach(topic => {
-        const text = topic.french.toLowerCase();
-        let cat = 'S5_2';
-
-        if (text.includes('enfant') || text.includes('baby-sitter') || text.includes('fille') || text.includes('garçon')) {
-            cat = 'S6_2';
-        } else if (text.includes('fête') || text.includes('anniversaire') || text.includes('mariage')) {
-            cat = 'S5_1';
-        } else if (text.includes('cinéma') || text.includes('film') || text.includes('série') || text.includes('zoo') || text.includes('aquarium')) {
-            cat = 'S4_1';
-        } else if (text.includes('musée') || text.includes('bibliothèque') || text.includes('théâtre') || text.includes('concert')) {
-            cat = 'S4_2';
-        } else if (text.includes('voyage') || text.includes('vacances') || text.includes('tourisme') || text.includes('ski') || text.includes('séjour')) {
-            cat = 'S3_1';
-        } else if (text.includes('vélo') || text.includes('transport') || text.includes('voiture') || text.includes('bus') || text.includes('train')) {
-            cat = 'S3_2';
-        } else if (text.includes('association') || text.includes('bénévolat')) {
-            cat = 'S7_1';
-        } else if (text.includes('animal') || text.includes('chien') || text.includes('chat') || text.includes('colis')) {
-            cat = 'S6_1';
-        } else if (text.includes('vendre') || text.includes('acheter') || text.includes('objets')) {
-            cat = 'S8';
-        } else if (text.includes('formation') || text.includes('cours') || text.includes('études') || text.includes('université')) {
-            cat = 'S2_2';
-        } else if (text.includes('travail') || text.includes('emploi') || text.includes('métier')) {
-            cat = 'S2_1';
-        } else if (text.includes('Canada') || text.includes('Québec') || text.includes('santé') || text.includes('Canadien')) {
-            cat = 'S7_2';
-        } else if (text.includes('ami') || text.includes('inviter')) {
-            cat = 'S5_2';
-        } else if (text.includes('location') || text.includes('louer') || text.includes('appartement') || text.includes('logement')) {
-            cat = 'S1';
-        }
-
-        const category = categories.find(c => c.id === cat);
-        if (category) {
-            category.topics.push(topic);
-        }
-    });
-
     const grid = document.getElementById('category-grid');
     grid.innerHTML = `
         <div class="category-card" onclick="showTask2CustomInput()" style="border:2px dashed #8e44ad;">
             <h3>✏️ 自定义题目</h3>
             <span class="topic-count">粘贴法语题目练习</span>
         </div>
-    ` + categories.map(cat => `
-        <div class="category-card" onclick="selectCategory('${cat.id}', '${cat.name}')">
-            <h3>${cat.name}</h3>
-            <span class="topic-count">${cat.topics.length} 道题目</span>
-        </div>
-    `).join('');
+    `;
 }
 
 function selectCategory(categoryId, categoryName) {
@@ -384,49 +321,57 @@ function startTask2Exam(topicNumber) {
 function playQuestion() {
     console.log('点击播放按钮');
     const text = currentTopic.french;
+    const playBtn = document.getElementById('play-btn');
+    playBtn.textContent = '🔊 重新播放...';
+    playBtn.disabled = true;
     document.getElementById('record-status').textContent = '🔊 正在播放题目...';
 
     speak(text, () => {
-        console.log('播放完成，显示开始按钮');
-        document.getElementById('start-btn').classList.remove('hidden');
-        document.getElementById('record-status').textContent = '播放完成，点击"开始准备"';
+        console.log('播放完成');
+        playBtn.textContent = '🔊 重新播放';
+        playBtn.disabled = false;
+        if (currentPhase === 'playing') {
+            document.getElementById('start-btn').classList.remove('hidden');
+            document.getElementById('record-status').textContent = '播放完成，点击"开始准备"';
+        }
     });
 }
 
 function speak(text, callback) {
     console.log('尝试播放语音:', text.substring(0, 50) + '...');
 
-    if ('speechSynthesis' in window) {
-        // 先停止当前播放
-        speechSynthesis.cancel();
+    if (!('speechSynthesis' in window)) {
+        console.error('浏览器不支持语音合成');
+        alert('浏览器不支持语音合成');
+        if (callback) callback();
+        return;
+    }
+
+    // 先停止当前播放
+    speechSynthesis.cancel();
+
+    function doSpeak() {
+        const voices = speechSynthesis.getVoices();
+        console.log('当前可用语音数量:', voices.length);
 
         const utterance = new SpeechSynthesisUtterance(text);
         utterance.lang = 'fr-FR';
-        utterance.rate = 0.8; // 稍微放慢一点，更清晰
+        utterance.rate = 0.8;
         utterance.pitch = 1;
         utterance.volume = 1;
 
-        // 尝试找更好的法语语音 - 优先选择特定供应商
-        const voices = speechSynthesis.getVoices();
-
         // 优先选择顺序：Google > Microsoft > Apple > 其他
-        // 这些语音通常更标准更好听
         let frenchVoice = null;
-
-        // 尝试找Google法语语音
         frenchVoice = voices.find(v => v.name.includes('Google') && v.lang.includes('fr'));
-
-        // 尝试找Microsoft法语语音
         if (!frenchVoice) {
             frenchVoice = voices.find(v => v.name.includes('Microsoft') && v.lang.includes('fr'));
         }
-
-        // 尝试找标准法语语音 (fr-FR)
+        if (!frenchVoice) {
+            frenchVoice = voices.find(v => v.name.includes('Apple') && v.lang.includes('fr'));
+        }
         if (!frenchVoice) {
             frenchVoice = voices.find(v => v.lang === 'fr-FR');
         }
-
-        // 任何包含法语的语言
         if (!frenchVoice) {
             frenchVoice = voices.find(v => v.lang.includes('fr'));
         }
@@ -435,31 +380,50 @@ function speak(text, callback) {
             utterance.voice = frenchVoice;
             console.log('使用语音:', frenchVoice.name, '语言:', frenchVoice.lang);
         } else {
-            console.log('未找到法语语音，使用默认');
+            console.warn('未找到法语语音，使用默认语音 (lang=fr-FR)');
         }
 
         utterance.onstart = () => {
             console.log('语音开始播放');
-            document.getElementById('record-status').textContent = '🔊 语音播放中...';
         };
 
         utterance.onend = () => {
             console.log('语音播放完成');
-            document.getElementById('record-status').textContent = '语音播放完成';
             if (callback) callback();
         };
 
         utterance.onerror = (e) => {
-            console.error('语音播放错误:', e);
-            document.getElementById('record-status').textContent = '语音播放出错';
+            console.error('语音播放错误:', e.error);
             if (callback) callback();
         };
 
-        speechSynthesis.speak(utterance);
+        // Chrome/Edge bug workaround: 加小延迟再播放
+        setTimeout(() => {
+            speechSynthesis.speak(utterance);
+        }, 100);
+    }
+
+    // Chrome/Edge: getVoices() 首次可能返回空数组，需等待 voiceschanged 事件
+    const voices = speechSynthesis.getVoices();
+    if (voices.length === 0) {
+        console.log('语音列表为空，等待加载...');
+        const onVoicesChanged = () => {
+            speechSynthesis.removeEventListener('voiceschanged', onVoicesChanged);
+            doSpeak();
+        };
+        speechSynthesis.addEventListener('voiceschanged', onVoicesChanged);
+        // 超时兜底：1秒后强制尝试
+        setTimeout(() => {
+            speechSynthesis.removeEventListener('voiceschanged', onVoicesChanged);
+            if (speechSynthesis.getVoices().length > 0) {
+                doSpeak();
+            } else {
+                console.warn('语音列表加载超时，强制尝试播放');
+                doSpeak();
+            }
+        }, 1000);
     } else {
-        console.error('浏览器不支持语音合成');
-        alert('浏览器不支持语音合成');
-        if (callback) callback();
+        doSpeak();
     }
 }
 
@@ -507,12 +471,12 @@ function startPreparation() {
 }
 
 function startAnswering() {
-    console.log('开始答题阶段，计时器设置为150秒');
+    console.log('开始答题阶段，计时器设置为210秒');
     currentPhase = 'answering';
-    currentTime = 150; // 2.5分钟 = 150秒
+    currentTime = 210; // 3.5分钟 = 210秒
 
     updateTimerDisplay();
-    document.getElementById('record-status').textContent = '🎤 答题中... 2.5分钟';
+    document.getElementById('record-status').textContent = '🎤 答题中... 3.5分钟';
 
     updatePhaseIndicator();
 
@@ -609,35 +573,15 @@ const tache3Categories = [
 
 // Tâche 3 分类显示
 function showTask3Categories() {
+    document.getElementById('categories-section-title').textContent = 'Tâche 3 - 选择分类';
     const grid = document.getElementById('category-grid');
-
-    grid.innerHTML = tache3Categories.map(cat => {
-        let count = 0;
-        if (cat.id === 'random') {
-            count = tache3Data.length;
-        } else {
-            count = tache3Data.filter(t => {
-                const text = t.french.toLowerCase();
-                return cat.keywords.some(kw => text.includes(kw));
-            }).length;
-        }
-
-        return `
-        <div class="category-card" onclick="selectTask3Category('${cat.id}', '${cat.name}')">
-            <h3>${cat.name}</h3>
-            <span class="topic-count">${count} 道题目</span>
-        </div>
-    `;
-    }).join('');
-
-    document.getElementById('category-title').textContent = 'Tâche 3 - 选择主题';
 
     grid.innerHTML = `
         <div class="category-card" onclick="showTask3CustomInput()" style="border:2px dashed #8e44ad;">
             <h3>✏️ 自定义题目</h3>
             <span class="topic-count">粘贴法语题目练习</span>
         </div>
-    ` + grid.innerHTML;
+    `;
 
     showSection('task2-categories');
 }
@@ -1323,12 +1267,14 @@ function showUserAnswer() {
         ${questionChinese && !isWriting ? `<p style="color:#f39c12;margin-bottom:10px;"><strong>📚 中文翻译：</strong></p><p>${questionChinese}</p>` : ''}
     `;
 
+    const answerLabel = isWriting ? '✍️ 你的写作：' : '🎤 你的回答：';
     document.getElementById('result-answer').innerHTML = `
-        <p style="margin-bottom:10px;"><strong>🎤 你的回答：</strong></p>
+        <p style="margin-bottom:10px;"><strong>${answerLabel}</strong></p>
         <div style="padding:15px;background:rgba(255,255,255,0.1);border-radius:10px;line-height:2;white-space:pre-wrap;font-size:1rem;">${answerHtml || '（无内容）'}</div>
     `;
 
     // 显示提示信息
+    const copyLabel = isWriting ? '✍️ 复制写作内容' : '🎤 复制回答内容';
     const saveBtnHtml = isCustomQuestion ? `
         <button class="btn-info" onclick="showCustomCategorySelectorAfterResult()" style="margin-top:10px;">📂 保存到分类</button>
     ` : '';
@@ -1358,7 +1304,45 @@ function showUserAnswer() {
         </div>
     `;
 
+    // 更新复制按钮文案
+    document.getElementById('copy-answer-btn').textContent = copyLabel;
+
     showSection('ai-result');
+}
+
+function copyAnswer() {
+    let answer;
+    if (currentTask === 't2') {
+        answer = document.getElementById('answer-text').value;
+    } else if (currentTask === 't3') {
+        answer = document.getElementById('task3-answer-text').value;
+    } else if (currentTask === 'writing1') {
+        answer = document.getElementById('writing1-answer').value;
+    } else {
+        answer = document.getElementById('writing2-answer').value;
+    }
+    if (!answer || !answer.trim()) {
+        alert('没有可复制的内容');
+        return;
+    }
+    navigator.clipboard.writeText(answer.trim()).then(() => {
+        const btn = document.getElementById('copy-answer-btn');
+        const originalText = btn.textContent;
+        btn.textContent = '✅ 已复制！';
+        setTimeout(() => { btn.textContent = originalText; }, 1500);
+    }).catch(() => {
+        // fallback
+        const textarea = document.createElement('textarea');
+        textarea.value = answer.trim();
+        document.body.appendChild(textarea);
+        textarea.select();
+        document.execCommand('copy');
+        document.body.removeChild(textarea);
+        const btn = document.getElementById('copy-answer-btn');
+        const originalText = btn.textContent;
+        btn.textContent = '✅ 已复制！';
+        setTimeout(() => { btn.textContent = originalText; }, 1500);
+    });
 }
 
 function downloadAnswer() {
